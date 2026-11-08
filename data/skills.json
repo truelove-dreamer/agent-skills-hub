@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-10-25",
+  "updated_at": "2026-11-08",
   "skills": [
     {
       "id": "anthropics-skills",
@@ -1209,6 +1209,44 @@
         "auto"
       ],
       "added_at": "2026-10-25"
+    },
+    {
+      "id": "alchaincyf-nuwa-skill",
+      "name": "alchaincyf/nuwa-skill",
+      "repo": "https://github.com/alchaincyf/nuwa-skill",
+      "entry": "https://github.com/alchaincyf/nuwa-skill/blob/5bb9b659b7750e2ae775308bf2af706e37cbae30/SKILL.md",
+      "description": "你想蒸馏的下一个员工，何必是同事。蒸馏任何人的思维方式——心智模型、决策启发式、表达DNA。Distill how anyone thinks.",
+      "categories": [
+        "developer"
+      ],
+      "platforms": [
+        "multi"
+      ],
+      "license": "",
+      "verified_at": "2026-11-08",
+      "tags": [
+        "auto"
+      ],
+      "added_at": "2026-11-08"
+    },
+    {
+      "id": "alchaincyf-zhangxuefeng-skill",
+      "name": "alchaincyf/zhangxuefeng-skill",
+      "repo": "https://github.com/alchaincyf/zhangxuefeng-skill",
+      "entry": "https://github.com/alchaincyf/zhangxuefeng-skill/blob/38bbd944e2ecbd7ec0232a7448fcb27ab4710da0/SKILL.md",
+      "description": "张雪峰.skill — 张雪峰的认知操作系统。高考志愿/考研/职业规划的实战思维框架。由女娲.skill生成。",
+      "categories": [
+        "developer"
+      ],
+      "platforms": [
+        "multi"
+      ],
+      "license": "",
+      "verified_at": "2026-11-08",
+      "tags": [
+        "auto"
+      ],
+      "added_at": "2026-11-08"
     }
   ]
 }
