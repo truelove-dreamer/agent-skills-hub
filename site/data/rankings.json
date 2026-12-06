@@ -1,8 +1,24 @@
 {
-  "updated_at": "2026-11-29",
+  "updated_at": "2026-12-06",
   "weekly": [
     {
       "rank": 1,
+      "id": "ponytail",
+      "name": "DietrichGebert/ponytail",
+      "repo": "https://github.com/DietrichGebert/ponytail",
+      "entry": "https://github.com/DietrichGebert/ponytail/blob/2ed6c52c9d7e5e56942508591085fd45dea277d3/README.md",
+      "description": "让 AI 智能体像资深工程师一样思考与工作，写出更贴近实战的代码",
+      "categories": [
+        "developer"
+      ],
+      "platforms": [
+        "multi"
+      ],
+      "stars": 205515,
+      "delta": 4606
+    },
+    {
+      "rank": 2,
       "id": "obra-superpowers",
       "name": "obra/superpowers",
       "repo": "https://github.com/obra/superpowers",
@@ -15,27 +31,28 @@
       "platforms": [
         "multi"
       ],
-      "stars": 329252,
-      "delta": 5439
+      "stars": 333406,
+      "delta": 4154
     },
     {
-      "rank": 2,
-      "id": "ponytail",
-      "name": "DietrichGebert/ponytail",
-      "repo": "https://github.com/DietrichGebert/ponytail",
-      "entry": "https://github.com/DietrichGebert/ponytail/blob/2ed6c52c9d7e5e56942508591085fd45dea277d3/README.md",
-      "description": "让 AI 智能体像资深工程师一样思考与工作，写出更贴近实战的代码",
+      "rank": 3,
+      "id": "taste-skill",
+      "name": "Leonxlnx/taste-skill",
+      "repo": "https://github.com/Leonxlnx/taste-skill",
+      "entry": "https://github.com/Leonxlnx/taste-skill/blob/e988add20dab0fa97d7a76781c48961c8184288e/README.md",
+      "description": "让 AI 输出更有品味，告别千篇一律的生成内容",
       "categories": [
-        "developer"
+        "designer",
+        "writer"
       ],
       "platforms": [
         "multi"
       ],
-      "stars": 200909,
-      "delta": 4468
+      "stars": 126046,
+      "delta": 3345
     },
     {
-      "rank": 3,
+      "rank": 4,
       "id": "anthropics-skills",
       "name": "anthropics/skills",
       "repo": "https://github.com/anthropics/skills",
@@ -49,25 +66,8 @@
       "platforms": [
         "claude-code"
       ],
-      "stars": 202003,
-      "delta": 3454
-    },
-    {
-      "rank": 4,
-      "id": "taste-skill",
-      "name": "Leonxlnx/taste-skill",
-      "repo": "https://github.com/Leonxlnx/taste-skill",
-      "entry": "https://github.com/Leonxlnx/taste-skill/blob/e988add20dab0fa97d7a76781c48961c8184288e/README.md",
-      "description": "让 AI 输出更有品味，告别千篇一律的生成内容",
-      "categories": [
-        "designer",
-        "writer"
-      ],
-      "platforms": [
-        "multi"
-      ],
-      "stars": 122701,
-      "delta": 2915
+      "stars": 204831,
+      "delta": 2828
     },
     {
       "rank": 5,
@@ -82,27 +82,11 @@
       "platforms": [
         "multi"
       ],
-      "stars": 74709,
-      "delta": 2675
+      "stars": 77421,
+      "delta": 2712
     },
     {
       "rank": 6,
-      "id": "claude-seo",
-      "name": "AgriciDaniel/claude-seo",
-      "repo": "https://github.com/AgriciDaniel/claude-seo",
-      "entry": "https://github.com/AgriciDaniel/claude-seo/blob/09d37c7b66ed3ca9c6efbdb765a805a6c76a8f01/README.md",
-      "description": "Claude Code 通用 SEO 技能：技术 SEO、E-E-A-T、schema 与 GEO/AEO",
-      "categories": [
-        "marketing"
-      ],
-      "platforms": [
-        "claude-code"
-      ],
-      "stars": 33130,
-      "delta": 1703
-    },
-    {
-      "rank": 7,
       "id": "addyosmani-agent-skills",
       "name": "addyosmani/agent-skills",
       "repo": "https://github.com/addyosmani/agent-skills",
@@ -114,11 +98,11 @@
       "platforms": [
         "multi"
       ],
-      "stars": 121055,
-      "delta": 1441
+      "stars": 122908,
+      "delta": 1853
     },
     {
-      "rank": 8,
+      "rank": 7,
       "id": "vincentwei1021-video-shotcraft",
       "name": "Vincentwei1021/video-shotcraft",
       "repo": "https://github.com/Vincentwei1021/video-shotcraft",
@@ -130,27 +114,11 @@
       "platforms": [
         "multi"
       ],
-      "stars": 23346,
-      "delta": 1359
+      "stars": 25169,
+      "delta": 1823
     },
     {
-      "rank": 9,
-      "id": "coreyhaines-marketingskills",
-      "name": "coreyhaines31/marketingskills",
-      "repo": "https://github.com/coreyhaines31/marketingskills",
-      "entry": "https://github.com/coreyhaines31/marketingskills/blob/7868cb9251fad80a73d26e488a5ad5f6c4a9f335/README.md",
-      "description": "面向 Claude Code 与 AI Agent 的营销技能：CRO、文案、SEO、数据分析与增长工程",
-      "categories": [
-        "marketing"
-      ],
-      "platforms": [
-        "multi"
-      ],
-      "stars": 63203,
-      "delta": 1297
-    },
-    {
-      "rank": 10,
+      "rank": 8,
       "id": "obsidian-skills",
       "name": "kepano/obsidian-skills",
       "repo": "https://github.com/kepano/obsidian-skills",
@@ -163,28 +131,43 @@
       "platforms": [
         "multi"
       ],
-      "stars": 54683,
-      "delta": 1284
+      "stars": 56504,
+      "delta": 1821
     },
     {
-      "rank": 11,
-      "id": "nature-skills",
-      "name": "Yuan1z0825/nature-skills",
-      "repo": "https://github.com/Yuan1z0825/nature-skills",
-      "entry": "https://github.com/Yuan1z0825/nature-skills/blob/d1fb103c635e63288c0f2174460276b1ab7582d8/README.md",
-      "description": "Nature 风格科研技能：论文阅读、写作、润色与审稿回复",
+      "rank": 9,
+      "id": "claude-seo",
+      "name": "AgriciDaniel/claude-seo",
+      "repo": "https://github.com/AgriciDaniel/claude-seo",
+      "entry": "https://github.com/AgriciDaniel/claude-seo/blob/09d37c7b66ed3ca9c6efbdb765a805a6c76a8f01/README.md",
+      "description": "Claude Code 通用 SEO 技能：技术 SEO、E-E-A-T、schema 与 GEO/AEO",
       "categories": [
-        "research",
-        "writer"
+        "marketing"
+      ],
+      "platforms": [
+        "claude-code"
+      ],
+      "stars": 34823,
+      "delta": 1693
+    },
+    {
+      "rank": 10,
+      "id": "coreyhaines-marketingskills",
+      "name": "coreyhaines31/marketingskills",
+      "repo": "https://github.com/coreyhaines31/marketingskills",
+      "entry": "https://github.com/coreyhaines31/marketingskills/blob/7868cb9251fad80a73d26e488a5ad5f6c4a9f335/README.md",
+      "description": "面向 Claude Code 与 AI Agent 的营销技能：CRO、文案、SEO、数据分析与增长工程",
+      "categories": [
+        "marketing"
       ],
       "platforms": [
         "multi"
       ],
-      "stars": 55422,
-      "delta": 959
+      "stars": 64601,
+      "delta": 1398
     },
     {
-      "rank": 12,
+      "rank": 11,
       "id": "vercel-labs-skills",
       "name": "vercel-labs/skills",
       "repo": "https://github.com/vercel-labs/skills",
@@ -197,27 +180,11 @@
       "platforms": [
         "multi"
       ],
-      "stars": 41303,
-      "delta": 931
+      "stars": 42495,
+      "delta": 1192
     },
     {
-      "rank": 13,
-      "id": "alchaincyf-huashu-design",
-      "name": "alchaincyf/huashu-design",
-      "repo": "https://github.com/alchaincyf/huashu-design",
-      "entry": "https://github.com/alchaincyf/huashu-design/blob/4fc7bfdbd5ec3fa2d43ce7a6433de60976a5e4b1/SKILL.md",
-      "description": "Huashu Design 3.0 · 在 agent 里打一句话，拿回能交付的设计：网页 / App 原型 / 可编辑 PPTX / 动画 / 信息图 · 六个候选挑三个方向 · 84 种带样张的风格库 · 越用越懂你的外观账本与设计体检 · HTML-native design skill for Claude Code, Codex, Cursor & any agent",
-      "categories": [
-        "designer"
-      ],
-      "platforms": [
-        "multi"
-      ],
-      "stars": 31197,
-      "delta": 918
-    },
-    {
-      "rank": 14,
+      "rank": 12,
       "id": "claude-scientific-skills",
       "name": "K-Dense-AI/claude-scientific-skills",
       "repo": "https://github.com/K-Dense-AI/claude-scientific-skills",
@@ -230,8 +197,41 @@
       "platforms": [
         "multi"
       ],
-      "stars": 58846,
-      "delta": 804
+      "stars": 59682,
+      "delta": 836
+    },
+    {
+      "rank": 13,
+      "id": "nature-skills",
+      "name": "Yuan1z0825/nature-skills",
+      "repo": "https://github.com/Yuan1z0825/nature-skills",
+      "entry": "https://github.com/Yuan1z0825/nature-skills/blob/d1fb103c635e63288c0f2174460276b1ab7582d8/README.md",
+      "description": "Nature 风格科研技能：论文阅读、写作、润色与审稿回复",
+      "categories": [
+        "research",
+        "writer"
+      ],
+      "platforms": [
+        "multi"
+      ],
+      "stars": 56250,
+      "delta": 828
+    },
+    {
+      "rank": 14,
+      "id": "garrytan-gstack",
+      "name": "garrytan/gstack",
+      "repo": "https://github.com/garrytan/gstack",
+      "entry": "https://github.com/garrytan/gstack/blob/5a0f2a3f69db9f9da6bdc092d9631d7f2afbcd1b/SKILL.md",
+      "description": "Ship agent-written code you can trust: review, QA, a destructive-command guard and PRs that carry their own evidence, for Claude Code and other coding agents.",
+      "categories": [
+        "developer"
+      ],
+      "platforms": [
+        "multi"
+      ],
+      "stars": 142627,
+      "delta": 748
     },
     {
       "rank": 15,
@@ -246,24 +246,24 @@
       "platforms": [
         "claude-code"
       ],
-      "stars": 48590,
-      "delta": 670
+      "stars": 49246,
+      "delta": 656
     },
     {
       "rank": 16,
-      "id": "virgiliojr94-book-to-skill",
-      "name": "virgiliojr94/book-to-skill",
-      "repo": "https://github.com/virgiliojr94/book-to-skill",
-      "entry": "https://github.com/virgiliojr94/book-to-skill/blob/3a97a7115ab3c82edf47f315b544fbcefdd8559c/SKILL.md",
-      "description": "Turn any technical book PDF into a Claude Code skill — ready to study, reference, and use while you work.",
+      "id": "alchaincyf-nuwa-skill",
+      "name": "alchaincyf/nuwa-skill",
+      "repo": "https://github.com/alchaincyf/nuwa-skill",
+      "entry": "https://github.com/alchaincyf/nuwa-skill/blob/5bb9b659b7750e2ae775308bf2af706e37cbae30/SKILL.md",
+      "description": "你想蒸馏的下一个员工，何必是同事。蒸馏任何人的思维方式——心智模型、决策启发式、表达DNA。Distill how anyone thinks.",
       "categories": [
         "developer"
       ],
       "platforms": [
         "multi"
       ],
-      "stars": 39234,
-      "delta": 576
+      "stars": 39833,
+      "delta": 569
     },
     {
       "rank": 17,
@@ -279,40 +279,40 @@
       "platforms": [
         "claude-code"
       ],
-      "stars": 80534,
-      "delta": 514
+      "stars": 81077,
+      "delta": 543
     },
     {
       "rank": 18,
-      "id": "aris-research",
-      "name": "wanshuiyin/Auto-claude-code-research-in-sleep",
-      "repo": "https://github.com/wanshuiyin/Auto-claude-code-research-in-sleep",
-      "entry": "https://github.com/wanshuiyin/Auto-claude-code-research-in-sleep/blob/e12e07c7b85ee1a4dc07e5463089aa16836af2bf/README.md",
-      "description": "ARIS：Markdown 版自主 ML 研究技能，支持跨模型评审循环",
-      "categories": [
-        "research"
-      ],
-      "platforms": [
-        "multi"
-      ],
-      "stars": 20062,
-      "delta": 502
-    },
-    {
-      "rank": 19,
-      "id": "alchaincyf-nuwa-skill",
-      "name": "alchaincyf/nuwa-skill",
-      "repo": "https://github.com/alchaincyf/nuwa-skill",
-      "entry": "https://github.com/alchaincyf/nuwa-skill/blob/5bb9b659b7750e2ae775308bf2af706e37cbae30/SKILL.md",
-      "description": "你想蒸馏的下一个员工，何必是同事。蒸馏任何人的思维方式——心智模型、决策启发式、表达DNA。Distill how anyone thinks.",
+      "id": "virgiliojr94-book-to-skill",
+      "name": "virgiliojr94/book-to-skill",
+      "repo": "https://github.com/virgiliojr94/book-to-skill",
+      "entry": "https://github.com/virgiliojr94/book-to-skill/blob/3a97a7115ab3c82edf47f315b544fbcefdd8559c/SKILL.md",
+      "description": "Turn any technical book PDF into a Claude Code skill — ready to study, reference, and use while you work.",
       "categories": [
         "developer"
       ],
       "platforms": [
         "multi"
       ],
-      "stars": 39264,
-      "delta": 499
+      "stars": 39776,
+      "delta": 542
+    },
+    {
+      "rank": 19,
+      "id": "alchaincyf-huashu-design",
+      "name": "alchaincyf/huashu-design",
+      "repo": "https://github.com/alchaincyf/huashu-design",
+      "entry": "https://github.com/alchaincyf/huashu-design/blob/4fc7bfdbd5ec3fa2d43ce7a6433de60976a5e4b1/SKILL.md",
+      "description": "Huashu Design 3.0 · 在 agent 里打一句话，拿回能交付的设计：网页 / App 原型 / 可编辑 PPTX / 动画 / 信息图 · 六个候选挑三个方向 · 84 种带样张的风格库 · 越用越懂你的外观账本与设计体检 · HTML-native design skill for Claude Code, Codex, Cursor & any agent",
+      "categories": [
+        "designer"
+      ],
+      "platforms": [
+        "multi"
+      ],
+      "stars": 31707,
+      "delta": 510
     },
     {
       "rank": 20,
@@ -327,11 +327,27 @@
       "platforms": [
         "claude-code"
       ],
-      "stars": 59015,
-      "delta": 472
+      "stars": 59463,
+      "delta": 448
     },
     {
       "rank": 21,
+      "id": "aris-research",
+      "name": "wanshuiyin/Auto-claude-code-research-in-sleep",
+      "repo": "https://github.com/wanshuiyin/Auto-claude-code-research-in-sleep",
+      "entry": "https://github.com/wanshuiyin/Auto-claude-code-research-in-sleep/blob/e12e07c7b85ee1a4dc07e5463089aa16836af2bf/README.md",
+      "description": "ARIS：Markdown 版自主 ML 研究技能，支持跨模型评审循环",
+      "categories": [
+        "research"
+      ],
+      "platforms": [
+        "multi"
+      ],
+      "stars": 20475,
+      "delta": 413
+    },
+    {
+      "rank": 22,
       "id": "agentic-awesome-skills",
       "name": "sickn33/agentic-awesome-skills",
       "repo": "https://github.com/sickn33/agentic-awesome-skills",
@@ -343,11 +359,43 @@
       "platforms": [
         "multi"
       ],
-      "stars": 50517,
-      "delta": 407
+      "stars": 50896,
+      "delta": 379
     },
     {
-      "rank": 22,
+      "rank": 23,
+      "id": "op7418-guizang-ppt-skill",
+      "name": "op7418/guizang-ppt-skill",
+      "repo": "https://github.com/op7418/guizang-ppt-skill",
+      "entry": "https://github.com/op7418/guizang-ppt-skill/blob/c91369c449d34755d320a8b81d0734000d99d1ab/SKILL.md",
+      "description": "AI-agent Skill for generating polished HTML slide decks: editorial magazine and Swiss layouts, image prompts, social covers, and a WebGL/low-power presentation runtime.",
+      "categories": [
+        "designer"
+      ],
+      "platforms": [
+        "multi"
+      ],
+      "stars": 30927,
+      "delta": 359
+    },
+    {
+      "rank": 24,
+      "id": "alirezarezvani-claude-skills",
+      "name": "alirezarezvani/claude-skills",
+      "repo": "https://github.com/alirezarezvani/claude-skills",
+      "entry": "https://github.com/alirezarezvani/claude-skills/blob/aa8d778811a557a2c28ccadda4cf3d0bd028a4cc/README.md",
+      "description": "345 个 Claude Code 技能与插件合集，覆盖开发、运维与办公场景",
+      "categories": [
+        "developer"
+      ],
+      "platforms": [
+        "claude-code"
+      ],
+      "stars": 30955,
+      "delta": 333
+    },
+    {
+      "rank": 25,
       "id": "ruvnet-ruflo",
       "name": "ruvnet/ruflo",
       "repo": "https://github.com/ruvnet/ruflo",
@@ -360,125 +408,11 @@
       "platforms": [
         "multi"
       ],
-      "stars": 82615,
-      "delta": 380
-    },
-    {
-      "rank": 23,
-      "id": "alirezarezvani-claude-skills",
-      "name": "alirezarezvani/claude-skills",
-      "repo": "https://github.com/alirezarezvani/claude-skills",
-      "entry": "https://github.com/alirezarezvani/claude-skills/blob/aa8d778811a557a2c28ccadda4cf3d0bd028a4cc/README.md",
-      "description": "345 个 Claude Code 技能与插件合集，覆盖开发、运维与办公场景",
-      "categories": [
-        "developer"
-      ],
-      "platforms": [
-        "claude-code"
-      ],
-      "stars": 30622,
-      "delta": 367
-    },
-    {
-      "rank": 24,
-      "id": "op7418-guizang-ppt-skill",
-      "name": "op7418/guizang-ppt-skill",
-      "repo": "https://github.com/op7418/guizang-ppt-skill",
-      "entry": "https://github.com/op7418/guizang-ppt-skill/blob/c91369c449d34755d320a8b81d0734000d99d1ab/SKILL.md",
-      "description": "AI-agent Skill for generating polished HTML slide decks: editorial magazine and Swiss layouts, image prompts, social covers, and a WebGL/low-power presentation runtime.",
-      "categories": [
-        "designer"
-      ],
-      "platforms": [
-        "multi"
-      ],
-      "stars": 30568,
-      "delta": 335
-    },
-    {
-      "rank": 25,
-      "id": "openai-skills",
-      "name": "openai/skills",
-      "repo": "https://github.com/openai/skills",
-      "entry": "https://github.com/openai/skills/blob/49f948faa9258a0c61caceaf225e179651397431/README.md",
-      "description": "OpenAI 官方 Codex 技能目录，提供面向 Codex 的 SKILL.md 技能集合",
-      "categories": [
-        "developer"
-      ],
-      "platforms": [
-        "codex"
-      ],
-      "stars": 29196,
-      "delta": 316
+      "stars": 82912,
+      "delta": 297
     },
     {
       "rank": 26,
-      "id": "wshobson-agents",
-      "name": "wshobson/agents",
-      "repo": "https://github.com/wshobson/agents",
-      "entry": "https://github.com/wshobson/agents/blob/c4b82b0ad771190355eb8e204b1329732a18449a/README.md",
-      "description": "多平台智能体插件市场，覆盖 Claude Code、Codex CLI、Cursor 等",
-      "categories": [
-        "developer"
-      ],
-      "platforms": [
-        "multi"
-      ],
-      "stars": 43025,
-      "delta": 244
-    },
-    {
-      "rank": 27,
-      "id": "baoyu-skills",
-      "name": "JimLiu/baoyu-skills",
-      "repo": "https://github.com/JimLiu/baoyu-skills",
-      "entry": "https://github.com/JimLiu/baoyu-skills/blob/6b7a2e417500561a5ecdd0b168332f4142584617/README.md",
-      "description": "中文社区热门的 Agent 技能合集（宝玉出品），覆盖多种日常与开发场景",
-      "categories": [
-        "developer",
-        "productivity"
-      ],
-      "platforms": [
-        "multi"
-      ],
-      "stars": 28016,
-      "delta": 232
-    },
-    {
-      "rank": 28,
-      "id": "awesome-copilot",
-      "name": "github/awesome-copilot",
-      "repo": "https://github.com/github/awesome-copilot",
-      "entry": "https://github.com/github/awesome-copilot/blob/55b952d2f9bd5b092d2f4b87fdbcf205a1a5ccc5/README.md",
-      "description": "GitHub Copilot 社区技能、指令与配置合集",
-      "categories": [
-        "developer"
-      ],
-      "platforms": [
-        "copilot"
-      ],
-      "stars": 41658,
-      "delta": 228
-    },
-    {
-      "rank": 29,
-      "id": "agentskills-spec",
-      "name": "agentskills/agentskills",
-      "repo": "https://github.com/agentskills/agentskills",
-      "entry": "https://github.com/agentskills/agentskills/blob/69ef37e9424c0a7ea9dd2293b559e43ec8176379/README.md",
-      "description": "Agent Skills 官方规范与文档仓库，定义 SKILL.md 标准与最佳实践",
-      "categories": [
-        "developer",
-        "productivity"
-      ],
-      "platforms": [
-        "multi"
-      ],
-      "stars": 27726,
-      "delta": 213
-    },
-    {
-      "rank": 30,
       "id": "anbeime-skill",
       "name": "anbeime/skill",
       "repo": "https://github.com/anbeime/skill",
@@ -490,27 +424,11 @@
       "platforms": [
         "multi"
       ],
-      "stars": 9993,
-      "delta": 202
+      "stars": 10233,
+      "delta": 240
     },
     {
-      "rank": 31,
-      "id": "nidhinjs-prompt-master",
-      "name": "nidhinjs/prompt-master",
-      "repo": "https://github.com/nidhinjs/prompt-master",
-      "entry": "https://github.com/nidhinjs/prompt-master/blob/d15eabbe5d2122eedc060bae8a771381e9873d1b/SKILL.md",
-      "description": "A Claude skill that writes the accurate prompts for any AI tool. Zero tokens or credits wasted. Full context and memory retention",
-      "categories": [
-        "developer"
-      ],
-      "platforms": [
-        "multi"
-      ],
-      "stars": 16421,
-      "delta": 200
-    },
-    {
-      "rank": 32,
+      "rank": 27,
       "id": "voltagent-awesome-agent-skills",
       "name": "VoltAgent/awesome-agent-skills",
       "repo": "https://github.com/VoltAgent/awesome-agent-skills",
@@ -523,75 +441,93 @@
       "platforms": [
         "multi"
       ],
-      "stars": 37616,
-      "delta": 192
+      "stars": 37843,
+      "delta": 227
+    },
+    {
+      "rank": 28,
+      "id": "wshobson-agents",
+      "name": "wshobson/agents",
+      "repo": "https://github.com/wshobson/agents",
+      "entry": "https://github.com/wshobson/agents/blob/c4b82b0ad771190355eb8e204b1329732a18449a/README.md",
+      "description": "多平台智能体插件市场，覆盖 Claude Code、Codex CLI、Cursor 等",
+      "categories": [
+        "developer"
+      ],
+      "platforms": [
+        "multi"
+      ],
+      "stars": 43250,
+      "delta": 225
+    },
+    {
+      "rank": 29,
+      "id": "baoyu-skills",
+      "name": "JimLiu/baoyu-skills",
+      "repo": "https://github.com/JimLiu/baoyu-skills",
+      "entry": "https://github.com/JimLiu/baoyu-skills/blob/6b7a2e417500561a5ecdd0b168332f4142584617/README.md",
+      "description": "中文社区热门的 Agent 技能合集（宝玉出品），覆盖多种日常与开发场景",
+      "categories": [
+        "developer",
+        "productivity"
+      ],
+      "platforms": [
+        "multi"
+      ],
+      "stars": 28241,
+      "delta": 225
+    },
+    {
+      "rank": 30,
+      "id": "wondelai-skills",
+      "name": "wondelai/skills",
+      "repo": "https://github.com/wondelai/skills",
+      "entry": "https://github.com/wondelai/skills/blob/6bac1534f9f256a56fc2b4dd0e70b9a692758966/README.md",
+      "description": "来自畅销书的业务、营销、UX 与编码框架技能（50+ 技能）",
+      "categories": [
+        "product",
+        "marketing"
+      ],
+      "platforms": [
+        "multi"
+      ],
+      "stars": 3032,
+      "delta": 218
+    },
+    {
+      "rank": 31,
+      "id": "awesome-copilot",
+      "name": "github/awesome-copilot",
+      "repo": "https://github.com/github/awesome-copilot",
+      "entry": "https://github.com/github/awesome-copilot/blob/55b952d2f9bd5b092d2f4b87fdbcf205a1a5ccc5/README.md",
+      "description": "GitHub Copilot 社区技能、指令与配置合集",
+      "categories": [
+        "developer"
+      ],
+      "platforms": [
+        "copilot"
+      ],
+      "stars": 41862,
+      "delta": 204
+    },
+    {
+      "rank": 32,
+      "id": "nidhinjs-prompt-master",
+      "name": "nidhinjs/prompt-master",
+      "repo": "https://github.com/nidhinjs/prompt-master",
+      "entry": "https://github.com/nidhinjs/prompt-master/blob/d15eabbe5d2122eedc060bae8a771381e9873d1b/SKILL.md",
+      "description": "A Claude skill that writes the accurate prompts for any AI tool. Zero tokens or credits wasted. Full context and memory retention",
+      "categories": [
+        "developer"
+      ],
+      "platforms": [
+        "multi"
+      ],
+      "stars": 16605,
+      "delta": 184
     },
     {
       "rank": 33,
-      "id": "pm-skills",
-      "name": "phuryn/pm-skills",
-      "repo": "https://github.com/phuryn/pm-skills",
-      "entry": "https://github.com/phuryn/pm-skills/blob/18468a95b427e70e258b51389796367c6f684e7d/README.md",
-      "description": "产品经理技能市场：100+ 技能覆盖发现、策略、执行与增长",
-      "categories": [
-        "product"
-      ],
-      "platforms": [
-        "multi"
-      ],
-      "stars": 28380,
-      "delta": 170
-    },
-    {
-      "rank": 34,
-      "id": "ai-research-skills",
-      "name": "Orchestra-Research/AI-Research-SKILLs",
-      "repo": "https://github.com/Orchestra-Research/AI-Research-SKILLs",
-      "entry": "https://github.com/Orchestra-Research/AI-Research-SKILLs/blob/773a52944ba4747a18bd4ae9ade53fff041adcbc/README.md",
-      "description": "AI 研究与工程技能库：选题、ML 论文写作与学术绘图",
-      "categories": [
-        "research"
-      ],
-      "platforms": [
-        "multi"
-      ],
-      "stars": 14894,
-      "delta": 167
-    },
-    {
-      "rank": 35,
-      "id": "titanwings-colleague-skill",
-      "name": "titanwings/colleague-skill",
-      "repo": "https://github.com/titanwings/colleague-skill",
-      "entry": "https://github.com/titanwings/colleague-skill/blob/22d96a76e05b91939493f604a0a46198d0d7f978/SKILL.md",
-      "description": "将冰冷的离别化为温暖的 Skill，欢迎加入数字生命1.0！Transforming cold farewells into warm skills? It's giving rebirth era. Welcome to Digital Life 1.0. 🫶",
-      "categories": [
-        "developer"
-      ],
-      "platforms": [
-        "multi"
-      ],
-      "stars": 26923,
-      "delta": 161
-    },
-    {
-      "rank": 36,
-      "id": "titanwings-distilly",
-      "name": "titanwings/distilly",
-      "repo": "https://github.com/titanwings/distilly",
-      "entry": "https://github.com/titanwings/distilly/blob/868c293f56116081733b78fc7db5f91634d7b62a/SKILL.md",
-      "description": "Distilly — Distill how they think into reusable Skills for any Agent or Bot. Formerly Colleague Skill（原同事 Skill）.",
-      "categories": [
-        "developer"
-      ],
-      "platforms": [
-        "multi"
-      ],
-      "stars": 26923,
-      "delta": 161
-    },
-    {
-      "rank": 37,
       "id": "trailofbits-skills",
       "name": "trailofbits/skills",
       "repo": "https://github.com/trailofbits/skills",
@@ -604,8 +540,73 @@
       "platforms": [
         "claude-code"
       ],
-      "stars": 8485,
-      "delta": 144
+      "stars": 8663,
+      "delta": 178
+    },
+    {
+      "rank": 34,
+      "id": "agentskills-spec",
+      "name": "agentskills/agentskills",
+      "repo": "https://github.com/agentskills/agentskills",
+      "entry": "https://github.com/agentskills/agentskills/blob/69ef37e9424c0a7ea9dd2293b559e43ec8176379/README.md",
+      "description": "Agent Skills 官方规范与文档仓库，定义 SKILL.md 标准与最佳实践",
+      "categories": [
+        "developer",
+        "productivity"
+      ],
+      "platforms": [
+        "multi"
+      ],
+      "stars": 27903,
+      "delta": 177
+    },
+    {
+      "rank": 35,
+      "id": "pm-skills",
+      "name": "phuryn/pm-skills",
+      "repo": "https://github.com/phuryn/pm-skills",
+      "entry": "https://github.com/phuryn/pm-skills/blob/18468a95b427e70e258b51389796367c6f684e7d/README.md",
+      "description": "产品经理技能市场：100+ 技能覆盖发现、策略、执行与增长",
+      "categories": [
+        "product"
+      ],
+      "platforms": [
+        "multi"
+      ],
+      "stars": 28551,
+      "delta": 171
+    },
+    {
+      "rank": 36,
+      "id": "openai-skills",
+      "name": "openai/skills",
+      "repo": "https://github.com/openai/skills",
+      "entry": "https://github.com/openai/skills/blob/49f948faa9258a0c61caceaf225e179651397431/README.md",
+      "description": "OpenAI 官方 Codex 技能目录，提供面向 Codex 的 SKILL.md 技能集合",
+      "categories": [
+        "developer"
+      ],
+      "platforms": [
+        "codex"
+      ],
+      "stars": 29341,
+      "delta": 145
+    },
+    {
+      "rank": 37,
+      "id": "ai-research-skills",
+      "name": "Orchestra-Research/AI-Research-SKILLs",
+      "repo": "https://github.com/Orchestra-Research/AI-Research-SKILLs",
+      "entry": "https://github.com/Orchestra-Research/AI-Research-SKILLs/blob/773a52944ba4747a18bd4ae9ade53fff041adcbc/README.md",
+      "description": "AI 研究与工程技能库：选题、ML 论文写作与学术绘图",
+      "categories": [
+        "research"
+      ],
+      "platforms": [
+        "multi"
+      ],
+      "stars": 15039,
+      "delta": 145
     },
     {
       "rank": 38,
@@ -621,60 +622,43 @@
       "platforms": [
         "multi"
       ],
-      "stars": 33651,
-      "delta": 142
+      "stars": 33789,
+      "delta": 138
     },
     {
       "rank": 39,
-      "id": "google-workspace-cli",
-      "name": "googleworkspace/cli",
-      "repo": "https://github.com/googleworkspace/cli",
-      "entry": "https://github.com/googleworkspace/cli/blob/a3768d0e82ad83cca2da97724e46bea4ff0e6dbd/README.md",
-      "description": "Google Workspace 官方命令行技能：Drive、Gmail、日历、表格一体化操作",
+      "id": "titanwings-colleague-skill",
+      "name": "titanwings/colleague-skill",
+      "repo": "https://github.com/titanwings/colleague-skill",
+      "entry": "https://github.com/titanwings/colleague-skill/blob/22d96a76e05b91939493f604a0a46198d0d7f978/SKILL.md",
+      "description": "将冰冷的离别化为温暖的 Skill，欢迎加入数字生命1.0！Transforming cold farewells into warm skills? It's giving rebirth era. Welcome to Digital Life 1.0. 🫶",
       "categories": [
-        "productivity"
+        "developer"
       ],
       "platforms": [
         "multi"
       ],
-      "stars": 32561,
-      "delta": 126
+      "stars": 27030,
+      "delta": 107
     },
     {
       "rank": 40,
-      "id": "awesome-openclaw-skills",
-      "name": "VoltAgent/awesome-openclaw-skills",
-      "repo": "https://github.com/VoltAgent/awesome-openclaw-skills",
-      "entry": "https://github.com/VoltAgent/awesome-openclaw-skills/blob/517a94d8d3e6cd27039ceefdbad36f19d4b73389/README.md",
-      "description": "OpenClaw 技能精选集，5400+ 技能筛选分类",
+      "id": "titanwings-distilly",
+      "name": "titanwings/distilly",
+      "repo": "https://github.com/titanwings/distilly",
+      "entry": "https://github.com/titanwings/distilly/blob/868c293f56116081733b78fc7db5f91634d7b62a/SKILL.md",
+      "description": "Distilly — Distill how they think into reusable Skills for any Agent or Bot. Formerly Colleague Skill（原同事 Skill）.",
       "categories": [
-        "developer",
-        "productivity"
+        "developer"
       ],
       "platforms": [
         "multi"
       ],
-      "stars": 54038,
-      "delta": 124
+      "stars": 27030,
+      "delta": 107
     },
     {
       "rank": 41,
-      "id": "teng-lin-notebooklm-py",
-      "name": "teng-lin/notebooklm-py",
-      "repo": "https://github.com/teng-lin/notebooklm-py",
-      "entry": "https://github.com/teng-lin/notebooklm-py/blob/07c8b61924667509177efca863a4aff8a632c2e7/SKILL.md",
-      "description": "Unofficial Python API and agentic skill for Google Gemini Notebook. Full programmatic access to NotebookLM's features—including capabilities the web UI doesn't expose—via Python, CLI, and AI agents like Claude Code, Codex, and OpenClaw.",
-      "categories": [
-        "designer"
-      ],
-      "platforms": [
-        "multi"
-      ],
-      "stars": 20427,
-      "delta": 101
-    },
-    {
-      "rank": 42,
       "id": "planning-with-files",
       "name": "OthmanAdi/planning-with-files",
       "repo": "https://github.com/OthmanAdi/planning-with-files",
@@ -687,11 +671,11 @@
       "platforms": [
         "multi"
       ],
-      "stars": 28275,
-      "delta": 96
+      "stars": 28377,
+      "delta": 102
     },
     {
-      "rank": 43,
+      "rank": 42,
       "id": "product-manager-skills",
       "name": "deanpeters/Product-Manager-Skills",
       "repo": "https://github.com/deanpeters/Product-Manager-Skills",
@@ -703,57 +687,74 @@
       "platforms": [
         "multi"
       ],
-      "stars": 8184,
-      "delta": 68
+      "stars": 8275,
+      "delta": 91
+    },
+    {
+      "rank": 43,
+      "id": "awesome-openclaw-skills",
+      "name": "VoltAgent/awesome-openclaw-skills",
+      "repo": "https://github.com/VoltAgent/awesome-openclaw-skills",
+      "entry": "https://github.com/VoltAgent/awesome-openclaw-skills/blob/517a94d8d3e6cd27039ceefdbad36f19d4b73389/README.md",
+      "description": "OpenClaw 技能精选集，5400+ 技能筛选分类",
+      "categories": [
+        "developer",
+        "productivity"
+      ],
+      "platforms": [
+        "multi"
+      ],
+      "stars": 54123,
+      "delta": 85
     },
     {
       "rank": 44,
-      "id": "wondelai-skills",
-      "name": "wondelai/skills",
-      "repo": "https://github.com/wondelai/skills",
-      "entry": "https://github.com/wondelai/skills/blob/6bac1534f9f256a56fc2b4dd0e70b9a692758966/README.md",
-      "description": "来自畅销书的业务、营销、UX 与编码框架技能（50+ 技能）",
+      "id": "google-workspace-cli",
+      "name": "googleworkspace/cli",
+      "repo": "https://github.com/googleworkspace/cli",
+      "entry": "https://github.com/googleworkspace/cli/blob/a3768d0e82ad83cca2da97724e46bea4ff0e6dbd/README.md",
+      "description": "Google Workspace 官方命令行技能：Drive、Gmail、日历、表格一体化操作",
       "categories": [
-        "product",
-        "marketing"
+        "productivity"
       ],
       "platforms": [
         "multi"
       ],
-      "stars": 2814,
-      "delta": 54
+      "stars": 32644,
+      "delta": 83
     },
     {
       "rank": 45,
-      "id": "notfair-plugin",
-      "name": "nowork-studio/notfair-plugin",
-      "repo": "https://github.com/nowork-studio/notfair-plugin",
-      "entry": "https://github.com/nowork-studio/notfair-plugin/blob/0906da31ad67ffe0372c8b2987cb93dc461bdf8d/README.md",
-      "description": "开源 SEO/GEO 与营销技能集合，供 AI Agent 使用",
+      "id": "teng-lin-notebooklm-py",
+      "name": "teng-lin/notebooklm-py",
+      "repo": "https://github.com/teng-lin/notebooklm-py",
+      "entry": "https://github.com/teng-lin/notebooklm-py/blob/07c8b61924667509177efca863a4aff8a632c2e7/SKILL.md",
+      "description": "Unofficial Python API and agentic skill for Google Gemini Notebook. Full programmatic access to NotebookLM's features—including capabilities the web UI doesn't expose—via Python, CLI, and AI agents like Claude Code, Codex, and OpenClaw.",
       "categories": [
-        "marketing"
+        "designer"
       ],
       "platforms": [
         "multi"
       ],
-      "stars": 4334,
-      "delta": 44
+      "stars": 20498,
+      "delta": 71
     },
     {
       "rank": 46,
-      "id": "web-quality-skills",
-      "name": "addyosmani/web-quality-skills",
-      "repo": "https://github.com/addyosmani/web-quality-skills",
-      "entry": "https://github.com/addyosmani/web-quality-skills/blob/95d6e255afe1596b557d7a8498517884438f5b3a/README.md",
-      "description": "基于 Lighthouse 与 Core Web Vitals 的 Web 质量优化技能",
+      "id": "microsoft-skills",
+      "name": "microsoft/skills",
+      "repo": "https://github.com/microsoft/skills",
+      "entry": "https://github.com/microsoft/skills/blob/e58528db9a006528a5fb0a2c029790fa6a9a7c0e/README.md",
+      "description": "微软官方技能与 MCP 集合，为编码 Agent 提供 SDK 相关领域知识",
       "categories": [
-        "developer"
+        "developer",
+        "devops"
       ],
       "platforms": [
         "multi"
       ],
-      "stars": 3146,
-      "delta": 29
+      "stars": 3313,
+      "delta": 54
     },
     {
       "rank": 47,
@@ -768,57 +769,56 @@
       "platforms": [
         "multi"
       ],
-      "stars": 10838,
-      "delta": 27
+      "stars": 10876,
+      "delta": 38
     },
     {
       "rank": 48,
-      "id": "microsoft-skills",
-      "name": "microsoft/skills",
-      "repo": "https://github.com/microsoft/skills",
-      "entry": "https://github.com/microsoft/skills/blob/e58528db9a006528a5fb0a2c029790fa6a9a7c0e/README.md",
-      "description": "微软官方技能与 MCP 集合，为编码 Agent 提供 SDK 相关领域知识",
-      "categories": [
-        "developer",
-        "devops"
-      ],
-      "platforms": [
-        "multi"
-      ],
-      "stars": 3259,
-      "delta": 27
-    },
-    {
-      "rank": 49,
-      "id": "aaron-marketing-skills",
-      "name": "aaron-he-zhu/aaron-marketing-skills",
-      "repo": "https://github.com/aaron-he-zhu/aaron-marketing-skills",
-      "entry": "https://github.com/aaron-he-zhu/aaron-marketing-skills/blob/72877356b2c796f28170ab2d24671deaa27ba8e1/README.md",
-      "description": "120 个营销技能 + 8 个命令：SEO/GEO、KOL、付费广告与邮件",
+      "id": "notfair-plugin",
+      "name": "nowork-studio/notfair-plugin",
+      "repo": "https://github.com/nowork-studio/notfair-plugin",
+      "entry": "https://github.com/nowork-studio/notfair-plugin/blob/0906da31ad67ffe0372c8b2987cb93dc461bdf8d/README.md",
+      "description": "开源 SEO/GEO 与营销技能集合，供 AI Agent 使用",
       "categories": [
         "marketing"
       ],
       "platforms": [
-        "claude-code"
+        "multi"
       ],
-      "stars": 3212,
-      "delta": 27
+      "stars": 4370,
+      "delta": 36
     },
     {
-      "rank": 50,
-      "id": "terraform-skill",
-      "name": "antonbabenko/terraform-skill",
-      "repo": "https://github.com/antonbabenko/terraform-skill",
-      "entry": "https://github.com/antonbabenko/terraform-skill/blob/0a3a4a66e99001347d36a41e10260a825be3ab62/README.md",
-      "description": "Terraform/OpenTofu 技能：测试、模块、CI/CD 与生产模式",
+      "rank": 49,
+      "id": "ai-marketing-skills",
+      "name": "ericosiu/ai-marketing-skills",
+      "repo": "https://github.com/ericosiu/ai-marketing-skills",
+      "entry": "https://github.com/ericosiu/ai-marketing-skills/blob/511cc89d186a185e7a4faefa4b54e9b74c1ec366/README.md",
+      "description": "开源 AI 营销技能：增长实验、销售漏斗、内容运营、外联与 SEO",
       "categories": [
-        "devops"
+        "marketing"
       ],
       "platforms": [
         "multi"
       ],
-      "stars": 2510,
-      "delta": 27
+      "stars": 3919,
+      "delta": 29
+    },
+    {
+      "rank": 50,
+      "id": "web-quality-skills",
+      "name": "addyosmani/web-quality-skills",
+      "repo": "https://github.com/addyosmani/web-quality-skills",
+      "entry": "https://github.com/addyosmani/web-quality-skills/blob/95d6e255afe1596b557d7a8498517884438f5b3a/README.md",
+      "description": "基于 Lighthouse 与 Core Web Vitals 的 Web 质量优化技能",
+      "categories": [
+        "developer"
+      ],
+      "platforms": [
+        "multi"
+      ],
+      "stars": 3174,
+      "delta": 28
     },
     {
       "rank": 51,
@@ -834,76 +834,11 @@
       "platforms": [
         "multi"
       ],
-      "stars": 6442,
-      "delta": 23
+      "stars": 6468,
+      "delta": 26
     },
     {
       "rank": 52,
-      "id": "ai-marketing-claude",
-      "name": "zubair-trabzada/ai-marketing-claude",
-      "repo": "https://github.com/zubair-trabzada/ai-marketing-claude",
-      "entry": "https://github.com/zubair-trabzada/ai-marketing-claude/blob/e5aa0ea4c5f30d8bc08771e8ea932463e76d3356/README.md",
-      "description": "Claude Code 营销套件：网站审计、文案生成与邮件自动化",
-      "categories": [
-        "marketing"
-      ],
-      "platforms": [
-        "claude-code"
-      ],
-      "stars": 2961,
-      "delta": 23
-    },
-    {
-      "rank": 53,
-      "id": "ai-marketing-skills",
-      "name": "ericosiu/ai-marketing-skills",
-      "repo": "https://github.com/ericosiu/ai-marketing-skills",
-      "entry": "https://github.com/ericosiu/ai-marketing-skills/blob/511cc89d186a185e7a4faefa4b54e9b74c1ec366/README.md",
-      "description": "开源 AI 营销技能：增长实验、销售漏斗、内容运营、外联与 SEO",
-      "categories": [
-        "marketing"
-      ],
-      "platforms": [
-        "multi"
-      ],
-      "stars": 3890,
-      "delta": 22
-    },
-    {
-      "rank": 54,
-      "id": "qinyan-academic-skills",
-      "name": "LeonChaoX/qinyan-academic-skills",
-      "repo": "https://github.com/LeonChaoX/qinyan-academic-skills",
-      "entry": "https://github.com/LeonChaoX/qinyan-academic-skills/blob/df5a498a81e0f9c8f79d814446dcf9e9b8f68888/README.md",
-      "description": "182 个可安装的学术研究技能：文献、数据与写作全流程",
-      "categories": [
-        "research",
-        "data-analyst"
-      ],
-      "platforms": [
-        "multi"
-      ],
-      "stars": 1077,
-      "delta": 22
-    },
-    {
-      "rank": 55,
-      "id": "nevamind-ai-memu",
-      "name": "NevaMind-AI/memU",
-      "repo": "https://github.com/NevaMind-AI/memU",
-      "entry": "https://github.com/NevaMind-AI/memU/blob/96fd3ec08853b40a9e4c743794446553df0a3bc4/SKILL.md",
-      "description": "Personal memory across agents",
-      "categories": [
-        "developer"
-      ],
-      "platforms": [
-        "multi"
-      ],
-      "stars": 14649,
-      "delta": 15
-    },
-    {
-      "rank": 56,
       "id": "medical-research-skills",
       "name": "aipoch/medical-research-skills",
       "repo": "https://github.com/aipoch/medical-research-skills",
@@ -916,11 +851,60 @@
       "platforms": [
         "multi"
       ],
-      "stars": 2093,
-      "delta": 14
+      "stars": 2117,
+      "delta": 24
     },
     {
-      "rank": 57,
+      "rank": 53,
+      "id": "aaron-marketing-skills",
+      "name": "aaron-he-zhu/aaron-marketing-skills",
+      "repo": "https://github.com/aaron-he-zhu/aaron-marketing-skills",
+      "entry": "https://github.com/aaron-he-zhu/aaron-marketing-skills/blob/72877356b2c796f28170ab2d24671deaa27ba8e1/README.md",
+      "description": "120 个营销技能 + 8 个命令：SEO/GEO、KOL、付费广告与邮件",
+      "categories": [
+        "marketing"
+      ],
+      "platforms": [
+        "claude-code"
+      ],
+      "stars": 3235,
+      "delta": 23
+    },
+    {
+      "rank": 54,
+      "id": "ai-marketing-claude",
+      "name": "zubair-trabzada/ai-marketing-claude",
+      "repo": "https://github.com/zubair-trabzada/ai-marketing-claude",
+      "entry": "https://github.com/zubair-trabzada/ai-marketing-claude/blob/e5aa0ea4c5f30d8bc08771e8ea932463e76d3356/README.md",
+      "description": "Claude Code 营销套件：网站审计、文案生成与邮件自动化",
+      "categories": [
+        "marketing"
+      ],
+      "platforms": [
+        "claude-code"
+      ],
+      "stars": 2979,
+      "delta": 18
+    },
+    {
+      "rank": 55,
+      "id": "qinyan-academic-skills",
+      "name": "LeonChaoX/qinyan-academic-skills",
+      "repo": "https://github.com/LeonChaoX/qinyan-academic-skills",
+      "entry": "https://github.com/LeonChaoX/qinyan-academic-skills/blob/df5a498a81e0f9c8f79d814446dcf9e9b8f68888/README.md",
+      "description": "182 个可安装的学术研究技能：文献、数据与写作全流程",
+      "categories": [
+        "research",
+        "data-analyst"
+      ],
+      "platforms": [
+        "multi"
+      ],
+      "stars": 1092,
+      "delta": 15
+    },
+    {
+      "rank": 56,
       "id": "academic-writing-skills",
       "name": "bahayonghang/academic-writing-skills",
       "repo": "https://github.com/bahayonghang/academic-writing-skills",
@@ -933,25 +917,40 @@
       "platforms": [
         "multi"
       ],
-      "stars": 572,
-      "delta": 12
+      "stars": 587,
+      "delta": 15
     },
     {
-      "rank": 58,
-      "id": "skills-top-stars",
-      "name": "wind8ai/skills-top-stars",
-      "repo": "https://github.com/wind8ai/skills-top-stars",
-      "entry": "https://github.com/wind8ai/skills-top-stars/blob/4f27da6c459de6b565a060b448266288581128d1/README.md",
-      "description": "GitHub 高星 Skills 项目精选，按星标与更新时间整理",
+      "rank": 57,
+      "id": "nevamind-ai-memu",
+      "name": "NevaMind-AI/memU",
+      "repo": "https://github.com/NevaMind-AI/memU",
+      "entry": "https://github.com/NevaMind-AI/memU/blob/96fd3ec08853b40a9e4c743794446553df0a3bc4/SKILL.md",
+      "description": "Personal memory across agents",
       "categories": [
-        "developer",
-        "productivity"
+        "developer"
       ],
       "platforms": [
         "multi"
       ],
-      "stars": 45,
-      "delta": 3
+      "stars": 14662,
+      "delta": 13
+    },
+    {
+      "rank": 58,
+      "id": "terraform-skill",
+      "name": "antonbabenko/terraform-skill",
+      "repo": "https://github.com/antonbabenko/terraform-skill",
+      "entry": "https://github.com/antonbabenko/terraform-skill/blob/0a3a4a66e99001347d36a41e10260a825be3ab62/README.md",
+      "description": "Terraform/OpenTofu 技能：测试、模块、CI/CD 与生产模式",
+      "categories": [
+        "devops"
+      ],
+      "platforms": [
+        "multi"
+      ],
+      "stars": 2523,
+      "delta": 13
     },
     {
       "rank": 59,
@@ -967,933 +966,11 @@
       "platforms": [
         "multi"
       ],
-      "stars": 48,
-      "delta": 2
-    }
-  ],
-  "monthly": [
-    {
-      "rank": 1,
-      "id": "ponytail",
-      "name": "DietrichGebert/ponytail",
-      "repo": "https://github.com/DietrichGebert/ponytail",
-      "entry": "https://github.com/DietrichGebert/ponytail/blob/2ed6c52c9d7e5e56942508591085fd45dea277d3/README.md",
-      "description": "让 AI 智能体像资深工程师一样思考与工作，写出更贴近实战的代码",
-      "categories": [
-        "developer"
-      ],
-      "platforms": [
-        "multi"
-      ],
-      "stars": 200909,
-      "delta": 25349
+      "stars": 51,
+      "delta": 3
     },
     {
-      "rank": 2,
-      "id": "obra-superpowers",
-      "name": "obra/superpowers",
-      "repo": "https://github.com/obra/superpowers",
-      "entry": "https://github.com/obra/superpowers/blob/b36e0829c6d0140e93cfef2ca599b1b07d4a7797/README.md",
-      "description": "Agentic 技能框架与软件开发方法论，内置 TDD、代码审查等高质量技能包",
-      "categories": [
-        "developer",
-        "productivity"
-      ],
-      "platforms": [
-        "multi"
-      ],
-      "stars": 329252,
-      "delta": 24590
-    },
-    {
-      "rank": 3,
-      "id": "taste-skill",
-      "name": "Leonxlnx/taste-skill",
-      "repo": "https://github.com/Leonxlnx/taste-skill",
-      "entry": "https://github.com/Leonxlnx/taste-skill/blob/e988add20dab0fa97d7a76781c48961c8184288e/README.md",
-      "description": "让 AI 输出更有品味，告别千篇一律的生成内容",
-      "categories": [
-        "designer",
-        "writer"
-      ],
-      "platforms": [
-        "multi"
-      ],
-      "stars": 122701,
-      "delta": 20662
-    },
-    {
-      "rank": 4,
-      "id": "anthropics-skills",
-      "name": "anthropics/skills",
-      "repo": "https://github.com/anthropics/skills",
-      "entry": "https://github.com/anthropics/skills/blob/f17010c9bb483898c1d9c9f42dde2b3a98889434/README.md",
-      "description": "Anthropic 官方技能集合，覆盖文档、创意与研发场景，含 docx/pdf/pptx/xlsx 文档技能",
-      "categories": [
-        "developer",
-        "writer",
-        "productivity"
-      ],
-      "platforms": [
-        "claude-code"
-      ],
-      "stars": 202003,
-      "delta": 18472
-    },
-    {
-      "rank": 5,
-      "id": "humanizer",
-      "name": "blader/humanizer",
-      "repo": "https://github.com/blader/humanizer",
-      "entry": "https://github.com/blader/humanizer/blob/523374dee72d67c7b2b5f858ea0094ffda49c3ac/README.md",
-      "description": "去除文本中的 AI 生成痕迹，让写作更像真人",
-      "categories": [
-        "writer"
-      ],
-      "platforms": [
-        "multi"
-      ],
-      "stars": 74709,
-      "delta": 14429
-    },
-    {
-      "rank": 6,
-      "id": "claude-seo",
-      "name": "AgriciDaniel/claude-seo",
-      "repo": "https://github.com/AgriciDaniel/claude-seo",
-      "entry": "https://github.com/AgriciDaniel/claude-seo/blob/09d37c7b66ed3ca9c6efbdb765a805a6c76a8f01/README.md",
-      "description": "Claude Code 通用 SEO 技能：技术 SEO、E-E-A-T、schema 与 GEO/AEO",
-      "categories": [
-        "marketing"
-      ],
-      "platforms": [
-        "claude-code"
-      ],
-      "stars": 33130,
-      "delta": 13023
-    },
-    {
-      "rank": 7,
-      "id": "addyosmani-agent-skills",
-      "name": "addyosmani/agent-skills",
-      "repo": "https://github.com/addyosmani/agent-skills",
-      "entry": "https://github.com/addyosmani/agent-skills/blob/be42637c5af93fdc8526b68ec2f2651b930f316c/README.md",
-      "description": "生产级工程技能集合，为 AI 编码智能体提供 Web 质量与工程实践技能",
-      "categories": [
-        "developer"
-      ],
-      "platforms": [
-        "multi"
-      ],
-      "stars": 121055,
-      "delta": 10825
-    },
-    {
-      "rank": 8,
-      "id": "vincentwei1021-video-shotcraft",
-      "name": "Vincentwei1021/video-shotcraft",
-      "repo": "https://github.com/Vincentwei1021/video-shotcraft",
-      "entry": "https://github.com/Vincentwei1021/video-shotcraft/blob/41ee360d82f4c491ba9d88a24a4add7d8ff1cf8b/SKILL.md",
-      "description": "AI video skill for Claude Code & Codex — cinematic product videos with Remotion: 152 shot recipe cards, 209 motion previews, a production-ready template",
-      "categories": [
-        "product"
-      ],
-      "platforms": [
-        "multi"
-      ],
-      "stars": 23346,
-      "delta": 9908
-    },
-    {
-      "rank": 9,
-      "id": "coreyhaines-marketingskills",
-      "name": "coreyhaines31/marketingskills",
-      "repo": "https://github.com/coreyhaines31/marketingskills",
-      "entry": "https://github.com/coreyhaines31/marketingskills/blob/7868cb9251fad80a73d26e488a5ad5f6c4a9f335/README.md",
-      "description": "面向 Claude Code 与 AI Agent 的营销技能：CRO、文案、SEO、数据分析与增长工程",
-      "categories": [
-        "marketing"
-      ],
-      "platforms": [
-        "multi"
-      ],
-      "stars": 63203,
-      "delta": 6817
-    },
-    {
-      "rank": 10,
-      "id": "alchaincyf-huashu-design",
-      "name": "alchaincyf/huashu-design",
-      "repo": "https://github.com/alchaincyf/huashu-design",
-      "entry": "https://github.com/alchaincyf/huashu-design/blob/4fc7bfdbd5ec3fa2d43ce7a6433de60976a5e4b1/SKILL.md",
-      "description": "Huashu Design 3.0 · 在 agent 里打一句话，拿回能交付的设计：网页 / App 原型 / 可编辑 PPTX / 动画 / 信息图 · 六个候选挑三个方向 · 84 种带样张的风格库 · 越用越懂你的外观账本与设计体检 · HTML-native design skill for Claude Code, Codex, Cursor & any agent",
-      "categories": [
-        "designer"
-      ],
-      "platforms": [
-        "multi"
-      ],
-      "stars": 31197,
-      "delta": 5097
-    },
-    {
-      "rank": 11,
-      "id": "nature-skills",
-      "name": "Yuan1z0825/nature-skills",
-      "repo": "https://github.com/Yuan1z0825/nature-skills",
-      "entry": "https://github.com/Yuan1z0825/nature-skills/blob/d1fb103c635e63288c0f2174460276b1ab7582d8/README.md",
-      "description": "Nature 风格科研技能：论文阅读、写作、润色与审稿回复",
-      "categories": [
-        "research",
-        "writer"
-      ],
-      "platforms": [
-        "multi"
-      ],
-      "stars": 55422,
-      "delta": 4983
-    },
-    {
-      "rank": 12,
-      "id": "vercel-labs-skills",
-      "name": "vercel-labs/skills",
-      "repo": "https://github.com/vercel-labs/skills",
-      "entry": "https://github.com/vercel-labs/skills/blob/c6f69c631292444cc541ac6d91e2226b0ff247da/README.md",
-      "description": "开源技能工具链，用 npx skills 一键搜索、安装和管理 Agent Skills",
-      "categories": [
-        "developer",
-        "devops"
-      ],
-      "platforms": [
-        "multi"
-      ],
-      "stars": 41303,
-      "delta": 4889
-    },
-    {
-      "rank": 13,
-      "id": "obsidian-skills",
-      "name": "kepano/obsidian-skills",
-      "repo": "https://github.com/kepano/obsidian-skills",
-      "entry": "https://github.com/kepano/obsidian-skills/blob/a1dc48e68138490d522c04cbf5822214c6eb1202/README.md",
-      "description": "Obsidian 智能体技能：通过 CLI 与开放格式高效管理笔记",
-      "categories": [
-        "writer",
-        "productivity"
-      ],
-      "platforms": [
-        "multi"
-      ],
-      "stars": 54683,
-      "delta": 4651
-    },
-    {
-      "rank": 14,
-      "id": "claude-scientific-skills",
-      "name": "K-Dense-AI/claude-scientific-skills",
-      "repo": "https://github.com/K-Dense-AI/claude-scientific-skills",
-      "entry": "https://github.com/K-Dense-AI/claude-scientific-skills/blob/5ad4aae76bc40257b914367afacc6fd686a282d5/README.md",
-      "description": "科研全流程技能库，从选题、实验设计到论文写作，社区广泛使用的科研技能集合",
-      "categories": [
-        "research",
-        "data-analyst"
-      ],
-      "platforms": [
-        "multi"
-      ],
-      "stars": 58846,
-      "delta": 4405
-    },
-    {
-      "rank": 15,
-      "id": "claude-plugins-official",
-      "name": "anthropics/claude-plugins-official",
-      "repo": "https://github.com/anthropics/claude-plugins-official",
-      "entry": "https://github.com/anthropics/claude-plugins-official/blob/4a3e6565eae08b14c5efcb842d87dee8ae99527f/README.md",
-      "description": "Anthropic 官方维护的 Claude Code 插件目录",
-      "categories": [
-        "developer"
-      ],
-      "platforms": [
-        "claude-code"
-      ],
-      "stars": 48590,
-      "delta": 4219
-    },
-    {
-      "rank": 16,
-      "id": "ruvnet-ruflo",
-      "name": "ruvnet/ruflo",
-      "repo": "https://github.com/ruvnet/ruflo",
-      "entry": "https://github.com/ruvnet/ruflo/blob/5efd5937e588d6e2d20d974f14593a4795562ef8/SKILL.md",
-      "description": "🌊 The original agent meta-harness. Deploy intelligent multi-player swarms, coordinate autonomous workflows, and build conversational AI systems. Features adaptive memory, self-learning intelligence, RAG integration, and native Claude Code / Codex / Hermes and many more Integrated",
-      "categories": [
-        "designer",
-        "devops"
-      ],
-      "platforms": [
-        "multi"
-      ],
-      "stars": 82615,
-      "delta": 3554
-    },
-    {
-      "rank": 17,
-      "id": "virgiliojr94-book-to-skill",
-      "name": "virgiliojr94/book-to-skill",
-      "repo": "https://github.com/virgiliojr94/book-to-skill",
-      "entry": "https://github.com/virgiliojr94/book-to-skill/blob/3a97a7115ab3c82edf47f315b544fbcefdd8559c/SKILL.md",
-      "description": "Turn any technical book PDF into a Claude Code skill — ready to study, reference, and use while you work.",
-      "categories": [
-        "developer"
-      ],
-      "platforms": [
-        "multi"
-      ],
-      "stars": 39234,
-      "delta": 3247
-    },
-    {
-      "rank": 18,
-      "id": "awesome-claude-skills",
-      "name": "ComposioHQ/awesome-claude-skills",
-      "repo": "https://github.com/ComposioHQ/awesome-claude-skills",
-      "entry": "https://github.com/ComposioHQ/awesome-claude-skills/blob/be2a406907dbc61b73e6827ded415c96139d13a2/README.md",
-      "description": "Claude Skills 精选目录，聚合社区优质技能、资源与工具",
-      "categories": [
-        "developer",
-        "productivity"
-      ],
-      "platforms": [
-        "claude-code"
-      ],
-      "stars": 80534,
-      "delta": 2685
-    },
-    {
-      "rank": 19,
-      "id": "awesome-claude-code",
-      "name": "hesreallyhim/awesome-claude-code",
-      "repo": "https://github.com/hesreallyhim/awesome-claude-code",
-      "entry": "https://github.com/hesreallyhim/awesome-claude-code/blob/fdc63ce220b1e795c37ab6f05f1bf0149bf4f0bd/README.md",
-      "description": "Claude Code 精选资源合集，涵盖技能、插件与最佳实践",
-      "categories": [
-        "developer"
-      ],
-      "platforms": [
-        "claude-code"
-      ],
-      "stars": 59015,
-      "delta": 2569
-    },
-    {
-      "rank": 20,
-      "id": "agentic-awesome-skills",
-      "name": "sickn33/agentic-awesome-skills",
-      "repo": "https://github.com/sickn33/agentic-awesome-skills",
-      "entry": "https://github.com/sickn33/agentic-awesome-skills/blob/1dd6daec9f43c59b5c2082c36abc59c9418b41c6/README.md",
-      "description": "Agent 优先的本地技能目录与发现控制台，提供完整目录发现与安装路径",
-      "categories": [
-        "developer"
-      ],
-      "platforms": [
-        "multi"
-      ],
-      "stars": 50517,
-      "delta": 2059
-    },
-    {
-      "rank": 21,
-      "id": "aris-research",
-      "name": "wanshuiyin/Auto-claude-code-research-in-sleep",
-      "repo": "https://github.com/wanshuiyin/Auto-claude-code-research-in-sleep",
-      "entry": "https://github.com/wanshuiyin/Auto-claude-code-research-in-sleep/blob/e12e07c7b85ee1a4dc07e5463089aa16836af2bf/README.md",
-      "description": "ARIS：Markdown 版自主 ML 研究技能，支持跨模型评审循环",
-      "categories": [
-        "research"
-      ],
-      "platforms": [
-        "multi"
-      ],
-      "stars": 20062,
-      "delta": 2050
-    },
-    {
-      "rank": 22,
-      "id": "op7418-guizang-ppt-skill",
-      "name": "op7418/guizang-ppt-skill",
-      "repo": "https://github.com/op7418/guizang-ppt-skill",
-      "entry": "https://github.com/op7418/guizang-ppt-skill/blob/c91369c449d34755d320a8b81d0734000d99d1ab/SKILL.md",
-      "description": "AI-agent Skill for generating polished HTML slide decks: editorial magazine and Swiss layouts, image prompts, social covers, and a WebGL/low-power presentation runtime.",
-      "categories": [
-        "designer"
-      ],
-      "platforms": [
-        "multi"
-      ],
-      "stars": 30568,
-      "delta": 1986
-    },
-    {
-      "rank": 23,
-      "id": "alirezarezvani-claude-skills",
-      "name": "alirezarezvani/claude-skills",
-      "repo": "https://github.com/alirezarezvani/claude-skills",
-      "entry": "https://github.com/alirezarezvani/claude-skills/blob/aa8d778811a557a2c28ccadda4cf3d0bd028a4cc/README.md",
-      "description": "345 个 Claude Code 技能与插件合集，覆盖开发、运维与办公场景",
-      "categories": [
-        "developer"
-      ],
-      "platforms": [
-        "claude-code"
-      ],
-      "stars": 30622,
-      "delta": 1965
-    },
-    {
-      "rank": 24,
-      "id": "nidhinjs-prompt-master",
-      "name": "nidhinjs/prompt-master",
-      "repo": "https://github.com/nidhinjs/prompt-master",
-      "entry": "https://github.com/nidhinjs/prompt-master/blob/d15eabbe5d2122eedc060bae8a771381e9873d1b/SKILL.md",
-      "description": "A Claude skill that writes the accurate prompts for any AI tool. Zero tokens or credits wasted. Full context and memory retention",
-      "categories": [
-        "developer"
-      ],
-      "platforms": [
-        "multi"
-      ],
-      "stars": 16421,
-      "delta": 1418
-    },
-    {
-      "rank": 25,
-      "id": "anbeime-skill",
-      "name": "anbeime/skill",
-      "repo": "https://github.com/anbeime/skill",
-      "entry": "https://github.com/anbeime/skill/blob/c54ef738f2aa0b06b78d669761d510e12b4dd864/SKILL.md",
-      "description": "收录最全、更新最快的技能Skills 商店，涵盖文档处理、内容创作、编程开发、机器学习、自动化工作流等多个领域的 72 个精选技能包。所有技能已打包完成，可直接安装使用！ 该商店中自动抓取了 Github 上的所有的 Skills 项目，并按照分类、更新时间、Star 数量等标签进行整理。",
-      "categories": [
-        "developer"
-      ],
-      "platforms": [
-        "multi"
-      ],
-      "stars": 9993,
-      "delta": 1386
-    },
-    {
-      "rank": 26,
-      "id": "wshobson-agents",
-      "name": "wshobson/agents",
-      "repo": "https://github.com/wshobson/agents",
-      "entry": "https://github.com/wshobson/agents/blob/c4b82b0ad771190355eb8e204b1329732a18449a/README.md",
-      "description": "多平台智能体插件市场，覆盖 Claude Code、Codex CLI、Cursor 等",
-      "categories": [
-        "developer"
-      ],
-      "platforms": [
-        "multi"
-      ],
-      "stars": 43025,
-      "delta": 1376
-    },
-    {
-      "rank": 27,
-      "id": "voltagent-awesome-agent-skills",
-      "name": "VoltAgent/awesome-agent-skills",
-      "repo": "https://github.com/VoltAgent/awesome-agent-skills",
-      "entry": "https://github.com/VoltAgent/awesome-agent-skills/blob/bb272b65c8162bed7e1f92d72e9323744ecdb6f5/README.md",
-      "description": "社区策展的 1000+ Agent Skills 目录，兼容 Claude Code、Codex、Cursor 等平台",
-      "categories": [
-        "developer",
-        "productivity"
-      ],
-      "platforms": [
-        "multi"
-      ],
-      "stars": 37616,
-      "delta": 1315
-    },
-    {
-      "rank": 28,
-      "id": "awesome-copilot",
-      "name": "github/awesome-copilot",
-      "repo": "https://github.com/github/awesome-copilot",
-      "entry": "https://github.com/github/awesome-copilot/blob/55b952d2f9bd5b092d2f4b87fdbcf205a1a5ccc5/README.md",
-      "description": "GitHub Copilot 社区技能、指令与配置合集",
-      "categories": [
-        "developer"
-      ],
-      "platforms": [
-        "copilot"
-      ],
-      "stars": 41658,
-      "delta": 1282
-    },
-    {
-      "rank": 29,
-      "id": "iofficeai-officecli",
-      "name": "iOfficeAI/OfficeCLI",
-      "repo": "https://github.com/iOfficeAI/OfficeCLI",
-      "entry": "https://github.com/iOfficeAI/OfficeCLI/blob/459b1a473faf33f2f52e697ac6d265a3f67b176a/SKILL.md",
-      "description": "OfficeCLI is the first and best Office suite  purpose-built for AI agents to read, edit, and automate Word, Excel, and PowerPoint files. Free, open-source, single binary, no Office installation required.",
-      "categories": [
-        "designer",
-        "productivity"
-      ],
-      "platforms": [
-        "multi"
-      ],
-      "stars": 33651,
-      "delta": 1250
-    },
-    {
-      "rank": 30,
-      "id": "agentskills-spec",
-      "name": "agentskills/agentskills",
-      "repo": "https://github.com/agentskills/agentskills",
-      "entry": "https://github.com/agentskills/agentskills/blob/69ef37e9424c0a7ea9dd2293b559e43ec8176379/README.md",
-      "description": "Agent Skills 官方规范与文档仓库，定义 SKILL.md 标准与最佳实践",
-      "categories": [
-        "developer",
-        "productivity"
-      ],
-      "platforms": [
-        "multi"
-      ],
-      "stars": 27726,
-      "delta": 1148
-    },
-    {
-      "rank": 31,
-      "id": "baoyu-skills",
-      "name": "JimLiu/baoyu-skills",
-      "repo": "https://github.com/JimLiu/baoyu-skills",
-      "entry": "https://github.com/JimLiu/baoyu-skills/blob/6b7a2e417500561a5ecdd0b168332f4142584617/README.md",
-      "description": "中文社区热门的 Agent 技能合集（宝玉出品），覆盖多种日常与开发场景",
-      "categories": [
-        "developer",
-        "productivity"
-      ],
-      "platforms": [
-        "multi"
-      ],
-      "stars": 28016,
-      "delta": 1088
-    },
-    {
-      "rank": 32,
-      "id": "pm-skills",
-      "name": "phuryn/pm-skills",
-      "repo": "https://github.com/phuryn/pm-skills",
-      "entry": "https://github.com/phuryn/pm-skills/blob/18468a95b427e70e258b51389796367c6f684e7d/README.md",
-      "description": "产品经理技能市场：100+ 技能覆盖发现、策略、执行与增长",
-      "categories": [
-        "product"
-      ],
-      "platforms": [
-        "multi"
-      ],
-      "stars": 28380,
-      "delta": 1027
-    },
-    {
-      "rank": 33,
-      "id": "ai-research-skills",
-      "name": "Orchestra-Research/AI-Research-SKILLs",
-      "repo": "https://github.com/Orchestra-Research/AI-Research-SKILLs",
-      "entry": "https://github.com/Orchestra-Research/AI-Research-SKILLs/blob/773a52944ba4747a18bd4ae9ade53fff041adcbc/README.md",
-      "description": "AI 研究与工程技能库：选题、ML 论文写作与学术绘图",
-      "categories": [
-        "research"
-      ],
-      "platforms": [
-        "multi"
-      ],
-      "stars": 14894,
-      "delta": 985
-    },
-    {
-      "rank": 34,
-      "id": "titanwings-colleague-skill",
-      "name": "titanwings/colleague-skill",
-      "repo": "https://github.com/titanwings/colleague-skill",
-      "entry": "https://github.com/titanwings/colleague-skill/blob/22d96a76e05b91939493f604a0a46198d0d7f978/SKILL.md",
-      "description": "将冰冷的离别化为温暖的 Skill，欢迎加入数字生命1.0！Transforming cold farewells into warm skills? It's giving rebirth era. Welcome to Digital Life 1.0. 🫶",
-      "categories": [
-        "developer"
-      ],
-      "platforms": [
-        "multi"
-      ],
-      "stars": 26923,
-      "delta": 939
-    },
-    {
-      "rank": 35,
-      "id": "titanwings-distilly",
-      "name": "titanwings/distilly",
-      "repo": "https://github.com/titanwings/distilly",
-      "entry": "https://github.com/titanwings/distilly/blob/868c293f56116081733b78fc7db5f91634d7b62a/SKILL.md",
-      "description": "Distilly — Distill how they think into reusable Skills for any Agent or Bot. Formerly Colleague Skill（原同事 Skill）.",
-      "categories": [
-        "developer"
-      ],
-      "platforms": [
-        "multi"
-      ],
-      "stars": 26923,
-      "delta": 939
-    },
-    {
-      "rank": 36,
-      "id": "openai-skills",
-      "name": "openai/skills",
-      "repo": "https://github.com/openai/skills",
-      "entry": "https://github.com/openai/skills/blob/49f948faa9258a0c61caceaf225e179651397431/README.md",
-      "description": "OpenAI 官方 Codex 技能目录，提供面向 Codex 的 SKILL.md 技能集合",
-      "categories": [
-        "developer"
-      ],
-      "platforms": [
-        "codex"
-      ],
-      "stars": 29196,
-      "delta": 908
-    },
-    {
-      "rank": 37,
-      "id": "awesome-openclaw-skills",
-      "name": "VoltAgent/awesome-openclaw-skills",
-      "repo": "https://github.com/VoltAgent/awesome-openclaw-skills",
-      "entry": "https://github.com/VoltAgent/awesome-openclaw-skills/blob/517a94d8d3e6cd27039ceefdbad36f19d4b73389/README.md",
-      "description": "OpenClaw 技能精选集，5400+ 技能筛选分类",
-      "categories": [
-        "developer",
-        "productivity"
-      ],
-      "platforms": [
-        "multi"
-      ],
-      "stars": 54038,
-      "delta": 712
-    },
-    {
-      "rank": 38,
-      "id": "google-workspace-cli",
-      "name": "googleworkspace/cli",
-      "repo": "https://github.com/googleworkspace/cli",
-      "entry": "https://github.com/googleworkspace/cli/blob/a3768d0e82ad83cca2da97724e46bea4ff0e6dbd/README.md",
-      "description": "Google Workspace 官方命令行技能：Drive、Gmail、日历、表格一体化操作",
-      "categories": [
-        "productivity"
-      ],
-      "platforms": [
-        "multi"
-      ],
-      "stars": 32561,
-      "delta": 703
-    },
-    {
-      "rank": 39,
-      "id": "trailofbits-skills",
-      "name": "trailofbits/skills",
-      "repo": "https://github.com/trailofbits/skills",
-      "entry": "https://github.com/trailofbits/skills/blob/304c81a8cefb6e3c029ebd0d12940ccf0713eccb/README.md",
-      "description": "安全研究专用技能，覆盖漏洞检测、代码审计与渗透测试工作流",
-      "categories": [
-        "developer",
-        "devops"
-      ],
-      "platforms": [
-        "claude-code"
-      ],
-      "stars": 8485,
-      "delta": 697
-    },
-    {
-      "rank": 40,
-      "id": "planning-with-files",
-      "name": "OthmanAdi/planning-with-files",
-      "repo": "https://github.com/OthmanAdi/planning-with-files",
-      "entry": "https://github.com/OthmanAdi/planning-with-files/blob/e8f505a4f5025df5b070494e46c25789582bff55/README.md",
-      "description": "基于文件的持久化规划技能，适合长任务与多智能体协作",
-      "categories": [
-        "developer",
-        "product"
-      ],
-      "platforms": [
-        "multi"
-      ],
-      "stars": 28275,
-      "delta": 646
-    },
-    {
-      "rank": 41,
-      "id": "teng-lin-notebooklm-py",
-      "name": "teng-lin/notebooklm-py",
-      "repo": "https://github.com/teng-lin/notebooklm-py",
-      "entry": "https://github.com/teng-lin/notebooklm-py/blob/07c8b61924667509177efca863a4aff8a632c2e7/SKILL.md",
-      "description": "Unofficial Python API and agentic skill for Google Gemini Notebook. Full programmatic access to NotebookLM's features—including capabilities the web UI doesn't expose—via Python, CLI, and AI agents like Claude Code, Codex, and OpenClaw.",
-      "categories": [
-        "designer"
-      ],
-      "platforms": [
-        "multi"
-      ],
-      "stars": 20427,
-      "delta": 539
-    },
-    {
-      "rank": 42,
-      "id": "product-manager-skills",
-      "name": "deanpeters/Product-Manager-Skills",
-      "repo": "https://github.com/deanpeters/Product-Manager-Skills",
-      "entry": "https://github.com/deanpeters/Product-Manager-Skills/blob/e58cff6818f50142bcd64558bfad5bf7a99c6f9b/README.md",
-      "description": "产品经理技能框架：基于实战方法，适配 Claude Code、Codex 等 AI Agent",
-      "categories": [
-        "product"
-      ],
-      "platforms": [
-        "multi"
-      ],
-      "stars": 8184,
-      "delta": 535
-    },
-    {
-      "rank": 43,
-      "id": "wondelai-skills",
-      "name": "wondelai/skills",
-      "repo": "https://github.com/wondelai/skills",
-      "entry": "https://github.com/wondelai/skills/blob/6bac1534f9f256a56fc2b4dd0e70b9a692758966/README.md",
-      "description": "来自畅销书的业务、营销、UX 与编码框架技能（50+ 技能）",
-      "categories": [
-        "product",
-        "marketing"
-      ],
-      "platforms": [
-        "multi"
-      ],
-      "stars": 2814,
-      "delta": 311
-    },
-    {
-      "rank": 44,
-      "id": "notfair-plugin",
-      "name": "nowork-studio/notfair-plugin",
-      "repo": "https://github.com/nowork-studio/notfair-plugin",
-      "entry": "https://github.com/nowork-studio/notfair-plugin/blob/0906da31ad67ffe0372c8b2987cb93dc461bdf8d/README.md",
-      "description": "开源 SEO/GEO 与营销技能集合，供 AI Agent 使用",
-      "categories": [
-        "marketing"
-      ],
-      "platforms": [
-        "multi"
-      ],
-      "stars": 4334,
-      "delta": 278
-    },
-    {
-      "rank": 45,
-      "id": "aaron-marketing-skills",
-      "name": "aaron-he-zhu/aaron-marketing-skills",
-      "repo": "https://github.com/aaron-he-zhu/aaron-marketing-skills",
-      "entry": "https://github.com/aaron-he-zhu/aaron-marketing-skills/blob/72877356b2c796f28170ab2d24671deaa27ba8e1/README.md",
-      "description": "120 个营销技能 + 8 个命令：SEO/GEO、KOL、付费广告与邮件",
-      "categories": [
-        "marketing"
-      ],
-      "platforms": [
-        "claude-code"
-      ],
-      "stars": 3212,
-      "delta": 200
-    },
-    {
-      "rank": 46,
-      "id": "ai-marketing-skills",
-      "name": "ericosiu/ai-marketing-skills",
-      "repo": "https://github.com/ericosiu/ai-marketing-skills",
-      "entry": "https://github.com/ericosiu/ai-marketing-skills/blob/511cc89d186a185e7a4faefa4b54e9b74c1ec366/README.md",
-      "description": "开源 AI 营销技能：增长实验、销售漏斗、内容运营、外联与 SEO",
-      "categories": [
-        "marketing"
-      ],
-      "platforms": [
-        "multi"
-      ],
-      "stars": 3890,
-      "delta": 166
-    },
-    {
-      "rank": 47,
-      "id": "ai-marketing-claude",
-      "name": "zubair-trabzada/ai-marketing-claude",
-      "repo": "https://github.com/zubair-trabzada/ai-marketing-claude",
-      "entry": "https://github.com/zubair-trabzada/ai-marketing-claude/blob/e5aa0ea4c5f30d8bc08771e8ea932463e76d3356/README.md",
-      "description": "Claude Code 营销套件：网站审计、文案生成与邮件自动化",
-      "categories": [
-        "marketing"
-      ],
-      "platforms": [
-        "claude-code"
-      ],
-      "stars": 2961,
-      "delta": 166
-    },
-    {
-      "rank": 48,
-      "id": "web-quality-skills",
-      "name": "addyosmani/web-quality-skills",
-      "repo": "https://github.com/addyosmani/web-quality-skills",
-      "entry": "https://github.com/addyosmani/web-quality-skills/blob/95d6e255afe1596b557d7a8498517884438f5b3a/README.md",
-      "description": "基于 Lighthouse 与 Core Web Vitals 的 Web 质量优化技能",
-      "categories": [
-        "developer"
-      ],
-      "platforms": [
-        "multi"
-      ],
-      "stars": 3146,
-      "delta": 163
-    },
-    {
-      "rank": 49,
-      "id": "heilcheng-awesome-agent-skills",
-      "name": "heilcheng/awesome-agent-skills",
-      "repo": "https://github.com/heilcheng/awesome-agent-skills",
-      "entry": "https://github.com/heilcheng/awesome-agent-skills/blob/de9056857eb0e96da833469d2ee3ac392058225d/README.md",
-      "description": "面向工程团队的 Agent Skills 精选目录，含教程与实战指南",
-      "categories": [
-        "developer",
-        "productivity"
-      ],
-      "platforms": [
-        "multi"
-      ],
-      "stars": 6442,
-      "delta": 136
-    },
-    {
-      "rank": 50,
-      "id": "microsoft-skills",
-      "name": "microsoft/skills",
-      "repo": "https://github.com/microsoft/skills",
-      "entry": "https://github.com/microsoft/skills/blob/e58528db9a006528a5fb0a2c029790fa6a9a7c0e/README.md",
-      "description": "微软官方技能与 MCP 集合，为编码 Agent 提供 SDK 相关领域知识",
-      "categories": [
-        "developer",
-        "devops"
-      ],
-      "platforms": [
-        "multi"
-      ],
-      "stars": 3259,
-      "delta": 114
-    },
-    {
-      "rank": 51,
-      "id": "medical-research-skills",
-      "name": "aipoch/medical-research-skills",
-      "repo": "https://github.com/aipoch/medical-research-skills",
-      "entry": "https://github.com/aipoch/medical-research-skills/blob/f5ef65b9bea79b6dd9553f52f95b0d08f7d64d26/README.md",
-      "description": "医学研究技能集：方案设计、数据分析、证据洞察与学术写作",
-      "categories": [
-        "research",
-        "data-analyst"
-      ],
-      "platforms": [
-        "multi"
-      ],
-      "stars": 2093,
-      "delta": 113
-    },
-    {
-      "rank": 52,
-      "id": "qinyan-academic-skills",
-      "name": "LeonChaoX/qinyan-academic-skills",
-      "repo": "https://github.com/LeonChaoX/qinyan-academic-skills",
-      "entry": "https://github.com/LeonChaoX/qinyan-academic-skills/blob/df5a498a81e0f9c8f79d814446dcf9e9b8f68888/README.md",
-      "description": "182 个可安装的学术研究技能：文献、数据与写作全流程",
-      "categories": [
-        "research",
-        "data-analyst"
-      ],
-      "platforms": [
-        "multi"
-      ],
-      "stars": 1077,
-      "delta": 98
-    },
-    {
-      "rank": 53,
-      "id": "nevamind-ai-memu",
-      "name": "NevaMind-AI/memU",
-      "repo": "https://github.com/NevaMind-AI/memU",
-      "entry": "https://github.com/NevaMind-AI/memU/blob/96fd3ec08853b40a9e4c743794446553df0a3bc4/SKILL.md",
-      "description": "Personal memory across agents",
-      "categories": [
-        "developer"
-      ],
-      "platforms": [
-        "multi"
-      ],
-      "stars": 14649,
-      "delta": 89
-    },
-    {
-      "rank": 54,
-      "id": "terraform-skill",
-      "name": "antonbabenko/terraform-skill",
-      "repo": "https://github.com/antonbabenko/terraform-skill",
-      "entry": "https://github.com/antonbabenko/terraform-skill/blob/0a3a4a66e99001347d36a41e10260a825be3ab62/README.md",
-      "description": "Terraform/OpenTofu 技能：测试、模块、CI/CD 与生产模式",
-      "categories": [
-        "devops"
-      ],
-      "platforms": [
-        "multi"
-      ],
-      "stars": 2510,
-      "delta": 85
-    },
-    {
-      "rank": 55,
-      "id": "academic-writing-skills",
-      "name": "bahayonghang/academic-writing-skills",
-      "repo": "https://github.com/bahayonghang/academic-writing-skills",
-      "entry": "https://github.com/bahayonghang/academic-writing-skills/blob/5f824c3fa067aa85340e165246e36f56893768df/README.md",
-      "description": "学术写作技能：BibTeX 检索、LaTeX 修复与投稿审计",
-      "categories": [
-        "writer",
-        "research"
-      ],
-      "platforms": [
-        "multi"
-      ],
-      "stars": 572,
-      "delta": 55
-    },
-    {
-      "rank": 56,
-      "id": "skills-top-stars",
-      "name": "wind8ai/skills-top-stars",
-      "repo": "https://github.com/wind8ai/skills-top-stars",
-      "entry": "https://github.com/wind8ai/skills-top-stars/blob/4f27da6c459de6b565a060b448266288581128d1/README.md",
-      "description": "GitHub 高星 Skills 项目精选，按星标与更新时间整理",
-      "categories": [
-        "developer",
-        "productivity"
-      ],
-      "platforms": [
-        "multi"
-      ],
-      "stars": 45,
-      "delta": 22
-    },
-    {
-      "rank": 57,
+      "rank": 60,
       "id": "agent-loop-skills",
       "name": "gaasher/Agent-Loop-Skills",
       "repo": "https://github.com/gaasher/Agent-Loop-Skills",
@@ -1906,57 +983,26 @@
       "platforms": [
         "multi"
       ],
-      "stars": 185,
-      "delta": 8
-    },
-    {
-      "rank": 58,
-      "id": "asta-plugins",
-      "name": "allenai/asta-plugins",
-      "repo": "https://github.com/allenai/asta-plugins",
-      "entry": "https://github.com/allenai/asta-plugins/blob/dffc199be1c52eed2225ee65c9e1aa4e42dae737/README.md",
-      "description": "AI2 数据分析插件：表格数据代码分析、图表生成与可视化",
-      "categories": [
-        "data-analyst",
-        "research"
-      ],
-      "platforms": [
-        "multi"
-      ],
-      "stars": 48,
-      "delta": 7
-    },
-    {
-      "rank": 59,
-      "id": "awesome-academic-skills",
-      "name": "cosen1024/awesome-academic-skills",
-      "repo": "https://github.com/cosen1024/awesome-academic-skills",
-      "entry": "https://github.com/cosen1024/awesome-academic-skills/blob/bcc3e92e88cd42536f7351839437e7de4d75ae1a/README.md",
-      "description": "可机器校验的科研 Agent Skills 清单，按科研工作流组织 13 个环节",
-      "categories": [
-        "research"
-      ],
-      "platforms": [
-        "multi"
-      ],
-      "stars": 12,
+      "stars": 187,
       "delta": 2
-    },
+    }
+  ],
+  "monthly": [
     {
-      "rank": 60,
-      "id": "terminal-skills",
-      "name": "chaterm/terminal-skills",
-      "repo": "https://github.com/chaterm/terminal-skills",
-      "entry": "https://github.com/chaterm/terminal-skills/blob/464c2954287ad0c0b9addb1ebfbb2150ddc0de24/README.md",
-      "description": "终端与 Kubernetes 的公开 Agent 技能",
+      "rank": 1,
+      "id": "garrytan-gstack",
+      "name": "garrytan/gstack",
+      "repo": "https://github.com/garrytan/gstack",
+      "entry": "https://github.com/garrytan/gstack/blob/5a0f2a3f69db9f9da6bdc092d9631d7f2afbcd1b/SKILL.md",
+      "description": "Ship agent-written code you can trust: review, QA, a destructive-command guard and PRs that carry their own evidence, for Claude Code and other coding agents.",
       "categories": [
-        "devops"
+        "developer"
       ],
       "platforms": [
         "multi"
       ],
-      "stars": 60,
-      "delta": 1
+      "stars": 142627,
+      "delta": 795
     }
   ],
   "yearly": [
@@ -1974,11 +1020,27 @@
       "platforms": [
         "multi"
       ],
-      "stars": 329252,
+      "stars": 333406,
       "delta": null
     },
     {
       "rank": 2,
+      "id": "ponytail",
+      "name": "DietrichGebert/ponytail",
+      "repo": "https://github.com/DietrichGebert/ponytail",
+      "entry": "https://github.com/DietrichGebert/ponytail/blob/2ed6c52c9d7e5e56942508591085fd45dea277d3/README.md",
+      "description": "让 AI 智能体像资深工程师一样思考与工作，写出更贴近实战的代码",
+      "categories": [
+        "developer"
+      ],
+      "platforms": [
+        "multi"
+      ],
+      "stars": 205515,
+      "delta": null
+    },
+    {
+      "rank": 3,
       "id": "anthropics-skills",
       "name": "anthropics/skills",
       "repo": "https://github.com/anthropics/skills",
@@ -1992,27 +1054,27 @@
       "platforms": [
         "claude-code"
       ],
-      "stars": 202003,
+      "stars": 204831,
       "delta": null
     },
     {
-      "rank": 3,
-      "id": "ponytail",
-      "name": "DietrichGebert/ponytail",
-      "repo": "https://github.com/DietrichGebert/ponytail",
-      "entry": "https://github.com/DietrichGebert/ponytail/blob/2ed6c52c9d7e5e56942508591085fd45dea277d3/README.md",
-      "description": "让 AI 智能体像资深工程师一样思考与工作，写出更贴近实战的代码",
+      "rank": 4,
+      "id": "garrytan-gstack",
+      "name": "garrytan/gstack",
+      "repo": "https://github.com/garrytan/gstack",
+      "entry": "https://github.com/garrytan/gstack/blob/5a0f2a3f69db9f9da6bdc092d9631d7f2afbcd1b/SKILL.md",
+      "description": "Ship agent-written code you can trust: review, QA, a destructive-command guard and PRs that carry their own evidence, for Claude Code and other coding agents.",
       "categories": [
         "developer"
       ],
       "platforms": [
         "multi"
       ],
-      "stars": 200909,
+      "stars": 142627,
       "delta": null
     },
     {
-      "rank": 4,
+      "rank": 5,
       "id": "taste-skill",
       "name": "Leonxlnx/taste-skill",
       "repo": "https://github.com/Leonxlnx/taste-skill",
@@ -2025,11 +1087,11 @@
       "platforms": [
         "multi"
       ],
-      "stars": 122701,
+      "stars": 126046,
       "delta": null
     },
     {
-      "rank": 5,
+      "rank": 6,
       "id": "addyosmani-agent-skills",
       "name": "addyosmani/agent-skills",
       "repo": "https://github.com/addyosmani/agent-skills",
@@ -2041,11 +1103,11 @@
       "platforms": [
         "multi"
       ],
-      "stars": 121055,
+      "stars": 122908,
       "delta": null
     },
     {
-      "rank": 6,
+      "rank": 7,
       "id": "ruvnet-ruflo",
       "name": "ruvnet/ruflo",
       "repo": "https://github.com/ruvnet/ruflo",
@@ -2058,11 +1120,11 @@
       "platforms": [
         "multi"
       ],
-      "stars": 82615,
+      "stars": 82912,
       "delta": null
     },
     {
-      "rank": 7,
+      "rank": 8,
       "id": "awesome-claude-skills",
       "name": "ComposioHQ/awesome-claude-skills",
       "repo": "https://github.com/ComposioHQ/awesome-claude-skills",
@@ -2075,11 +1137,11 @@
       "platforms": [
         "claude-code"
       ],
-      "stars": 80534,
+      "stars": 81077,
       "delta": null
     },
     {
-      "rank": 8,
+      "rank": 9,
       "id": "humanizer",
       "name": "blader/humanizer",
       "repo": "https://github.com/blader/humanizer",
@@ -2091,11 +1153,11 @@
       "platforms": [
         "multi"
       ],
-      "stars": 74709,
+      "stars": 77421,
       "delta": null
     },
     {
-      "rank": 9,
+      "rank": 10,
       "id": "coreyhaines-marketingskills",
       "name": "coreyhaines31/marketingskills",
       "repo": "https://github.com/coreyhaines31/marketingskills",
@@ -2107,23 +1169,7 @@
       "platforms": [
         "multi"
       ],
-      "stars": 63203,
-      "delta": null
-    },
-    {
-      "rank": 10,
-      "id": "awesome-claude-code",
-      "name": "hesreallyhim/awesome-claude-code",
-      "repo": "https://github.com/hesreallyhim/awesome-claude-code",
-      "entry": "https://github.com/hesreallyhim/awesome-claude-code/blob/fdc63ce220b1e795c37ab6f05f1bf0149bf4f0bd/README.md",
-      "description": "Claude Code 精选资源合集，涵盖技能、插件与最佳实践",
-      "categories": [
-        "developer"
-      ],
-      "platforms": [
-        "claude-code"
-      ],
-      "stars": 59015,
+      "stars": 64601,
       "delta": null
     },
     {
@@ -2140,24 +1186,23 @@
       "platforms": [
         "multi"
       ],
-      "stars": 58846,
+      "stars": 59682,
       "delta": null
     },
     {
       "rank": 12,
-      "id": "nature-skills",
-      "name": "Yuan1z0825/nature-skills",
-      "repo": "https://github.com/Yuan1z0825/nature-skills",
-      "entry": "https://github.com/Yuan1z0825/nature-skills/blob/d1fb103c635e63288c0f2174460276b1ab7582d8/README.md",
-      "description": "Nature 风格科研技能：论文阅读、写作、润色与审稿回复",
+      "id": "awesome-claude-code",
+      "name": "hesreallyhim/awesome-claude-code",
+      "repo": "https://github.com/hesreallyhim/awesome-claude-code",
+      "entry": "https://github.com/hesreallyhim/awesome-claude-code/blob/fdc63ce220b1e795c37ab6f05f1bf0149bf4f0bd/README.md",
+      "description": "Claude Code 精选资源合集，涵盖技能、插件与最佳实践",
       "categories": [
-        "research",
-        "writer"
+        "developer"
       ],
       "platforms": [
-        "multi"
+        "claude-code"
       ],
-      "stars": 55422,
+      "stars": 59463,
       "delta": null
     },
     {
@@ -2174,11 +1219,28 @@
       "platforms": [
         "multi"
       ],
-      "stars": 54683,
+      "stars": 56504,
       "delta": null
     },
     {
       "rank": 14,
+      "id": "nature-skills",
+      "name": "Yuan1z0825/nature-skills",
+      "repo": "https://github.com/Yuan1z0825/nature-skills",
+      "entry": "https://github.com/Yuan1z0825/nature-skills/blob/d1fb103c635e63288c0f2174460276b1ab7582d8/README.md",
+      "description": "Nature 风格科研技能：论文阅读、写作、润色与审稿回复",
+      "categories": [
+        "research",
+        "writer"
+      ],
+      "platforms": [
+        "multi"
+      ],
+      "stars": 56250,
+      "delta": null
+    },
+    {
+      "rank": 15,
       "id": "awesome-openclaw-skills",
       "name": "VoltAgent/awesome-openclaw-skills",
       "repo": "https://github.com/VoltAgent/awesome-openclaw-skills",
@@ -2191,11 +1253,11 @@
       "platforms": [
         "multi"
       ],
-      "stars": 54038,
+      "stars": 54123,
       "delta": null
     },
     {
-      "rank": 15,
+      "rank": 16,
       "id": "agentic-awesome-skills",
       "name": "sickn33/agentic-awesome-skills",
       "repo": "https://github.com/sickn33/agentic-awesome-skills",
@@ -2207,11 +1269,11 @@
       "platforms": [
         "multi"
       ],
-      "stars": 50517,
+      "stars": 50896,
       "delta": null
     },
     {
-      "rank": 16,
+      "rank": 17,
       "id": "claude-plugins-official",
       "name": "anthropics/claude-plugins-official",
       "repo": "https://github.com/anthropics/claude-plugins-official",
@@ -2223,11 +1285,11 @@
       "platforms": [
         "claude-code"
       ],
-      "stars": 48590,
+      "stars": 49246,
       "delta": null
     },
     {
-      "rank": 17,
+      "rank": 18,
       "id": "wshobson-agents",
       "name": "wshobson/agents",
       "repo": "https://github.com/wshobson/agents",
@@ -2239,23 +1301,7 @@
       "platforms": [
         "multi"
       ],
-      "stars": 43025,
-      "delta": null
-    },
-    {
-      "rank": 18,
-      "id": "awesome-copilot",
-      "name": "github/awesome-copilot",
-      "repo": "https://github.com/github/awesome-copilot",
-      "entry": "https://github.com/github/awesome-copilot/blob/55b952d2f9bd5b092d2f4b87fdbcf205a1a5ccc5/README.md",
-      "description": "GitHub Copilot 社区技能、指令与配置合集",
-      "categories": [
-        "developer"
-      ],
-      "platforms": [
-        "copilot"
-      ],
-      "stars": 41658,
+      "stars": 43250,
       "delta": null
     },
     {
@@ -2272,11 +1318,27 @@
       "platforms": [
         "multi"
       ],
-      "stars": 41303,
+      "stars": 42495,
       "delta": null
     },
     {
       "rank": 20,
+      "id": "awesome-copilot",
+      "name": "github/awesome-copilot",
+      "repo": "https://github.com/github/awesome-copilot",
+      "entry": "https://github.com/github/awesome-copilot/blob/55b952d2f9bd5b092d2f4b87fdbcf205a1a5ccc5/README.md",
+      "description": "GitHub Copilot 社区技能、指令与配置合集",
+      "categories": [
+        "developer"
+      ],
+      "platforms": [
+        "copilot"
+      ],
+      "stars": 41862,
+      "delta": null
+    },
+    {
+      "rank": 21,
       "id": "alchaincyf-nuwa-skill",
       "name": "alchaincyf/nuwa-skill",
       "repo": "https://github.com/alchaincyf/nuwa-skill",
@@ -2288,11 +1350,11 @@
       "platforms": [
         "multi"
       ],
-      "stars": 39264,
+      "stars": 39833,
       "delta": null
     },
     {
-      "rank": 21,
+      "rank": 22,
       "id": "virgiliojr94-book-to-skill",
       "name": "virgiliojr94/book-to-skill",
       "repo": "https://github.com/virgiliojr94/book-to-skill",
@@ -2304,11 +1366,11 @@
       "platforms": [
         "multi"
       ],
-      "stars": 39234,
+      "stars": 39776,
       "delta": null
     },
     {
-      "rank": 22,
+      "rank": 23,
       "id": "voltagent-awesome-agent-skills",
       "name": "VoltAgent/awesome-agent-skills",
       "repo": "https://github.com/VoltAgent/awesome-agent-skills",
@@ -2321,24 +1383,7 @@
       "platforms": [
         "multi"
       ],
-      "stars": 37616,
-      "delta": null
-    },
-    {
-      "rank": 23,
-      "id": "iofficeai-officecli",
-      "name": "iOfficeAI/OfficeCLI",
-      "repo": "https://github.com/iOfficeAI/OfficeCLI",
-      "entry": "https://github.com/iOfficeAI/OfficeCLI/blob/459b1a473faf33f2f52e697ac6d265a3f67b176a/SKILL.md",
-      "description": "OfficeCLI is the first and best Office suite  purpose-built for AI agents to read, edit, and automate Word, Excel, and PowerPoint files. Free, open-source, single binary, no Office installation required.",
-      "categories": [
-        "designer",
-        "productivity"
-      ],
-      "platforms": [
-        "multi"
-      ],
-      "stars": 33651,
+      "stars": 37843,
       "delta": null
     },
     {
@@ -2354,11 +1399,28 @@
       "platforms": [
         "claude-code"
       ],
-      "stars": 33130,
+      "stars": 34823,
       "delta": null
     },
     {
       "rank": 25,
+      "id": "iofficeai-officecli",
+      "name": "iOfficeAI/OfficeCLI",
+      "repo": "https://github.com/iOfficeAI/OfficeCLI",
+      "entry": "https://github.com/iOfficeAI/OfficeCLI/blob/459b1a473faf33f2f52e697ac6d265a3f67b176a/SKILL.md",
+      "description": "OfficeCLI is the first and best Office suite  purpose-built for AI agents to read, edit, and automate Word, Excel, and PowerPoint files. Free, open-source, single binary, no Office installation required.",
+      "categories": [
+        "designer",
+        "productivity"
+      ],
+      "platforms": [
+        "multi"
+      ],
+      "stars": 33789,
+      "delta": null
+    },
+    {
+      "rank": 26,
       "id": "google-workspace-cli",
       "name": "googleworkspace/cli",
       "repo": "https://github.com/googleworkspace/cli",
@@ -2370,11 +1432,11 @@
       "platforms": [
         "multi"
       ],
-      "stars": 32561,
+      "stars": 32644,
       "delta": null
     },
     {
-      "rank": 26,
+      "rank": 27,
       "id": "alchaincyf-huashu-design",
       "name": "alchaincyf/huashu-design",
       "repo": "https://github.com/alchaincyf/huashu-design",
@@ -2386,11 +1448,11 @@
       "platforms": [
         "multi"
       ],
-      "stars": 31197,
+      "stars": 31707,
       "delta": null
     },
     {
-      "rank": 27,
+      "rank": 28,
       "id": "alirezarezvani-claude-skills",
       "name": "alirezarezvani/claude-skills",
       "repo": "https://github.com/alirezarezvani/claude-skills",
@@ -2402,11 +1464,11 @@
       "platforms": [
         "claude-code"
       ],
-      "stars": 30622,
+      "stars": 30955,
       "delta": null
     },
     {
-      "rank": 28,
+      "rank": 29,
       "id": "op7418-guizang-ppt-skill",
       "name": "op7418/guizang-ppt-skill",
       "repo": "https://github.com/op7418/guizang-ppt-skill",
@@ -2418,11 +1480,11 @@
       "platforms": [
         "multi"
       ],
-      "stars": 30568,
+      "stars": 30927,
       "delta": null
     },
     {
-      "rank": 29,
+      "rank": 30,
       "id": "openai-skills",
       "name": "openai/skills",
       "repo": "https://github.com/openai/skills",
@@ -2434,11 +1496,11 @@
       "platforms": [
         "codex"
       ],
-      "stars": 29196,
+      "stars": 29341,
       "delta": null
     },
     {
-      "rank": 30,
+      "rank": 31,
       "id": "pm-skills",
       "name": "phuryn/pm-skills",
       "repo": "https://github.com/phuryn/pm-skills",
@@ -2450,11 +1512,11 @@
       "platforms": [
         "multi"
       ],
-      "stars": 28380,
+      "stars": 28551,
       "delta": null
     },
     {
-      "rank": 31,
+      "rank": 32,
       "id": "planning-with-files",
       "name": "OthmanAdi/planning-with-files",
       "repo": "https://github.com/OthmanAdi/planning-with-files",
@@ -2467,11 +1529,11 @@
       "platforms": [
         "multi"
       ],
-      "stars": 28275,
+      "stars": 28377,
       "delta": null
     },
     {
-      "rank": 32,
+      "rank": 33,
       "id": "baoyu-skills",
       "name": "JimLiu/baoyu-skills",
       "repo": "https://github.com/JimLiu/baoyu-skills",
@@ -2484,11 +1546,11 @@
       "platforms": [
         "multi"
       ],
-      "stars": 28016,
+      "stars": 28241,
       "delta": null
     },
     {
-      "rank": 33,
+      "rank": 34,
       "id": "agentskills-spec",
       "name": "agentskills/agentskills",
       "repo": "https://github.com/agentskills/agentskills",
@@ -2501,11 +1563,11 @@
       "platforms": [
         "multi"
       ],
-      "stars": 27726,
+      "stars": 27903,
       "delta": null
     },
     {
-      "rank": 34,
+      "rank": 35,
       "id": "titanwings-colleague-skill",
       "name": "titanwings/colleague-skill",
       "repo": "https://github.com/titanwings/colleague-skill",
@@ -2517,11 +1579,11 @@
       "platforms": [
         "multi"
       ],
-      "stars": 26923,
+      "stars": 27030,
       "delta": null
     },
     {
-      "rank": 35,
+      "rank": 36,
       "id": "titanwings-distilly",
       "name": "titanwings/distilly",
       "repo": "https://github.com/titanwings/distilly",
@@ -2533,11 +1595,11 @@
       "platforms": [
         "multi"
       ],
-      "stars": 26923,
+      "stars": 27030,
       "delta": null
     },
     {
-      "rank": 36,
+      "rank": 37,
       "id": "vincentwei1021-video-shotcraft",
       "name": "Vincentwei1021/video-shotcraft",
       "repo": "https://github.com/Vincentwei1021/video-shotcraft",
@@ -2549,11 +1611,11 @@
       "platforms": [
         "multi"
       ],
-      "stars": 23346,
+      "stars": 25169,
       "delta": null
     },
     {
-      "rank": 37,
+      "rank": 38,
       "id": "teng-lin-notebooklm-py",
       "name": "teng-lin/notebooklm-py",
       "repo": "https://github.com/teng-lin/notebooklm-py",
@@ -2565,11 +1627,11 @@
       "platforms": [
         "multi"
       ],
-      "stars": 20427,
+      "stars": 20498,
       "delta": null
     },
     {
-      "rank": 38,
+      "rank": 39,
       "id": "aris-research",
       "name": "wanshuiyin/Auto-claude-code-research-in-sleep",
       "repo": "https://github.com/wanshuiyin/Auto-claude-code-research-in-sleep",
@@ -2581,11 +1643,11 @@
       "platforms": [
         "multi"
       ],
-      "stars": 20062,
+      "stars": 20475,
       "delta": null
     },
     {
-      "rank": 39,
+      "rank": 40,
       "id": "nidhinjs-prompt-master",
       "name": "nidhinjs/prompt-master",
       "repo": "https://github.com/nidhinjs/prompt-master",
@@ -2597,11 +1659,11 @@
       "platforms": [
         "multi"
       ],
-      "stars": 16421,
+      "stars": 16605,
       "delta": null
     },
     {
-      "rank": 40,
+      "rank": 41,
       "id": "ai-research-skills",
       "name": "Orchestra-Research/AI-Research-SKILLs",
       "repo": "https://github.com/Orchestra-Research/AI-Research-SKILLs",
@@ -2613,11 +1675,11 @@
       "platforms": [
         "multi"
       ],
-      "stars": 14894,
+      "stars": 15039,
       "delta": null
     },
     {
-      "rank": 41,
+      "rank": 42,
       "id": "nevamind-ai-memu",
       "name": "NevaMind-AI/memU",
       "repo": "https://github.com/NevaMind-AI/memU",
@@ -2629,11 +1691,11 @@
       "platforms": [
         "multi"
       ],
-      "stars": 14649,
+      "stars": 14662,
       "delta": null
     },
     {
-      "rank": 42,
+      "rank": 43,
       "id": "alchaincyf-zhangxuefeng-skill",
       "name": "alchaincyf/zhangxuefeng-skill",
       "repo": "https://github.com/alchaincyf/zhangxuefeng-skill",
@@ -2645,11 +1707,11 @@
       "platforms": [
         "multi"
       ],
-      "stars": 10838,
+      "stars": 10876,
       "delta": null
     },
     {
-      "rank": 43,
+      "rank": 44,
       "id": "anbeime-skill",
       "name": "anbeime/skill",
       "repo": "https://github.com/anbeime/skill",
@@ -2661,11 +1723,11 @@
       "platforms": [
         "multi"
       ],
-      "stars": 9993,
+      "stars": 10233,
       "delta": null
     },
     {
-      "rank": 44,
+      "rank": 45,
       "id": "trailofbits-skills",
       "name": "trailofbits/skills",
       "repo": "https://github.com/trailofbits/skills",
@@ -2678,11 +1740,11 @@
       "platforms": [
         "claude-code"
       ],
-      "stars": 8485,
+      "stars": 8663,
       "delta": null
     },
     {
-      "rank": 45,
+      "rank": 46,
       "id": "product-manager-skills",
       "name": "deanpeters/Product-Manager-Skills",
       "repo": "https://github.com/deanpeters/Product-Manager-Skills",
@@ -2694,11 +1756,11 @@
       "platforms": [
         "multi"
       ],
-      "stars": 8184,
+      "stars": 8275,
       "delta": null
     },
     {
-      "rank": 46,
+      "rank": 47,
       "id": "heilcheng-awesome-agent-skills",
       "name": "heilcheng/awesome-agent-skills",
       "repo": "https://github.com/heilcheng/awesome-agent-skills",
@@ -2711,11 +1773,11 @@
       "platforms": [
         "multi"
       ],
-      "stars": 6442,
+      "stars": 6468,
       "delta": null
     },
     {
-      "rank": 47,
+      "rank": 48,
       "id": "notfair-plugin",
       "name": "nowork-studio/notfair-plugin",
       "repo": "https://github.com/nowork-studio/notfair-plugin",
@@ -2727,11 +1789,11 @@
       "platforms": [
         "multi"
       ],
-      "stars": 4334,
+      "stars": 4370,
       "delta": null
     },
     {
-      "rank": 48,
+      "rank": 49,
       "id": "ai-marketing-skills",
       "name": "ericosiu/ai-marketing-skills",
       "repo": "https://github.com/ericosiu/ai-marketing-skills",
@@ -2743,11 +1805,11 @@
       "platforms": [
         "multi"
       ],
-      "stars": 3890,
+      "stars": 3919,
       "delta": null
     },
     {
-      "rank": 49,
+      "rank": 50,
       "id": "microsoft-skills",
       "name": "microsoft/skills",
       "repo": "https://github.com/microsoft/skills",
@@ -2760,11 +1822,11 @@
       "platforms": [
         "multi"
       ],
-      "stars": 3259,
+      "stars": 3313,
       "delta": null
     },
     {
-      "rank": 50,
+      "rank": 51,
       "id": "aaron-marketing-skills",
       "name": "aaron-he-zhu/aaron-marketing-skills",
       "repo": "https://github.com/aaron-he-zhu/aaron-marketing-skills",
@@ -2776,11 +1838,11 @@
       "platforms": [
         "claude-code"
       ],
-      "stars": 3212,
+      "stars": 3235,
       "delta": null
     },
     {
-      "rank": 51,
+      "rank": 52,
       "id": "web-quality-skills",
       "name": "addyosmani/web-quality-skills",
       "repo": "https://github.com/addyosmani/web-quality-skills",
@@ -2792,23 +1854,7 @@
       "platforms": [
         "multi"
       ],
-      "stars": 3146,
-      "delta": null
-    },
-    {
-      "rank": 52,
-      "id": "ai-marketing-claude",
-      "name": "zubair-trabzada/ai-marketing-claude",
-      "repo": "https://github.com/zubair-trabzada/ai-marketing-claude",
-      "entry": "https://github.com/zubair-trabzada/ai-marketing-claude/blob/e5aa0ea4c5f30d8bc08771e8ea932463e76d3356/README.md",
-      "description": "Claude Code 营销套件：网站审计、文案生成与邮件自动化",
-      "categories": [
-        "marketing"
-      ],
-      "platforms": [
-        "claude-code"
-      ],
-      "stars": 2961,
+      "stars": 3174,
       "delta": null
     },
     {
@@ -2825,11 +1871,27 @@
       "platforms": [
         "multi"
       ],
-      "stars": 2814,
+      "stars": 3032,
       "delta": null
     },
     {
       "rank": 54,
+      "id": "ai-marketing-claude",
+      "name": "zubair-trabzada/ai-marketing-claude",
+      "repo": "https://github.com/zubair-trabzada/ai-marketing-claude",
+      "entry": "https://github.com/zubair-trabzada/ai-marketing-claude/blob/e5aa0ea4c5f30d8bc08771e8ea932463e76d3356/README.md",
+      "description": "Claude Code 营销套件：网站审计、文案生成与邮件自动化",
+      "categories": [
+        "marketing"
+      ],
+      "platforms": [
+        "claude-code"
+      ],
+      "stars": 2979,
+      "delta": null
+    },
+    {
+      "rank": 55,
       "id": "terraform-skill",
       "name": "antonbabenko/terraform-skill",
       "repo": "https://github.com/antonbabenko/terraform-skill",
@@ -2841,11 +1903,11 @@
       "platforms": [
         "multi"
       ],
-      "stars": 2510,
+      "stars": 2523,
       "delta": null
     },
     {
-      "rank": 55,
+      "rank": 56,
       "id": "medical-research-skills",
       "name": "aipoch/medical-research-skills",
       "repo": "https://github.com/aipoch/medical-research-skills",
@@ -2858,11 +1920,11 @@
       "platforms": [
         "multi"
       ],
-      "stars": 2093,
+      "stars": 2117,
       "delta": null
     },
     {
-      "rank": 56,
+      "rank": 57,
       "id": "qinyan-academic-skills",
       "name": "LeonChaoX/qinyan-academic-skills",
       "repo": "https://github.com/LeonChaoX/qinyan-academic-skills",
@@ -2875,11 +1937,11 @@
       "platforms": [
         "multi"
       ],
-      "stars": 1077,
+      "stars": 1092,
       "delta": null
     },
     {
-      "rank": 57,
+      "rank": 58,
       "id": "academic-writing-skills",
       "name": "bahayonghang/academic-writing-skills",
       "repo": "https://github.com/bahayonghang/academic-writing-skills",
@@ -2892,11 +1954,11 @@
       "platforms": [
         "multi"
       ],
-      "stars": 572,
+      "stars": 587,
       "delta": null
     },
     {
-      "rank": 58,
+      "rank": 59,
       "id": "agent-loop-skills",
       "name": "gaasher/Agent-Loop-Skills",
       "repo": "https://github.com/gaasher/Agent-Loop-Skills",
@@ -2909,11 +1971,11 @@
       "platforms": [
         "multi"
       ],
-      "stars": 185,
+      "stars": 187,
       "delta": null
     },
     {
-      "rank": 59,
+      "rank": 60,
       "id": "terminal-skills",
       "name": "chaterm/terminal-skills",
       "repo": "https://github.com/chaterm/terminal-skills",
@@ -2929,7 +1991,7 @@
       "delta": null
     },
     {
-      "rank": 60,
+      "rank": 61,
       "id": "asta-plugins",
       "name": "allenai/asta-plugins",
       "repo": "https://github.com/allenai/asta-plugins",
@@ -2942,11 +2004,11 @@
       "platforms": [
         "multi"
       ],
-      "stars": 48,
+      "stars": 51,
       "delta": null
     },
     {
-      "rank": 61,
+      "rank": 62,
       "id": "skills-top-stars",
       "name": "wind8ai/skills-top-stars",
       "repo": "https://github.com/wind8ai/skills-top-stars",
@@ -2963,7 +2025,7 @@
       "delta": null
     },
     {
-      "rank": 62,
+      "rank": 63,
       "id": "awesome-academic-skills",
       "name": "cosen1024/awesome-academic-skills",
       "repo": "https://github.com/cosen1024/awesome-academic-skills",

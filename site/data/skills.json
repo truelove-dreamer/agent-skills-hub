@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-11-29",
+  "updated_at": "2026-12-06",
   "skills": [
     {
       "id": "anthropics-skills",
@@ -1051,6 +1051,22 @@
       "repo": "https://github.com/alchaincyf/zhangxuefeng-skill",
       "entry": "https://github.com/alchaincyf/zhangxuefeng-skill/blob/38bbd944e2ecbd7ec0232a7448fcb27ab4710da0/SKILL.md",
       "description": "张雪峰.skill — 张雪峰的认知操作系统。高考志愿/考研/职业规划的实战思维框架。由女娲.skill生成。",
+      "categories": [
+        "developer"
+      ],
+      "platforms": [
+        "multi"
+      ],
+      "tags": [
+        "auto"
+      ]
+    },
+    {
+      "id": "garrytan-gstack",
+      "name": "garrytan/gstack",
+      "repo": "https://github.com/garrytan/gstack",
+      "entry": "https://github.com/garrytan/gstack/blob/5a0f2a3f69db9f9da6bdc092d9631d7f2afbcd1b/SKILL.md",
+      "description": "Ship agent-written code you can trust: review, QA, a destructive-command guard and PRs that carry their own evidence, for Claude Code and other coding agents.",
       "categories": [
         "developer"
       ],

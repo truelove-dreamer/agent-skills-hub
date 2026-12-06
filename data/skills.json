@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-11-08",
+  "updated_at": "2026-12-06",
   "skills": [
     {
       "id": "anthropics-skills",
@@ -1247,6 +1247,25 @@
         "auto"
       ],
       "added_at": "2026-11-08"
+    },
+    {
+      "id": "garrytan-gstack",
+      "name": "garrytan/gstack",
+      "repo": "https://github.com/garrytan/gstack",
+      "entry": "https://github.com/garrytan/gstack/blob/5a0f2a3f69db9f9da6bdc092d9631d7f2afbcd1b/SKILL.md",
+      "description": "Ship agent-written code you can trust: review, QA, a destructive-command guard and PRs that carry their own evidence, for Claude Code and other coding agents.",
+      "categories": [
+        "developer"
+      ],
+      "platforms": [
+        "multi"
+      ],
+      "license": "",
+      "verified_at": "2026-12-06",
+      "tags": [
+        "auto"
+      ],
+      "added_at": "2026-12-06"
     }
   ]
 }
